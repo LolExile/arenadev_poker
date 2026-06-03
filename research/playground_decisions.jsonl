@@ -1,0 +1,30 @@
+{"street": "Preflop", "a": {"action": "check", "message": "T8o not in BB open range", "reasoning": "{vr: \"ln:unknown\", ke: \"40% eq\", bf: [], pp: \"OOP see flop\"}"}}
+{"street": "Flop", "a": {"action": "check", "message": "check flop on neutral, eq 33%", "reasoning": "{vr: \"ln:unknown\", ke: \"40% eq\", bf: [FD-s], pp: \"OOP barrel T\"}"}}
+{"street": "Flop", "a": {"action": "call", "message": "call: eq 36% >= price 16%", "reasoning": "{vr: \"ln:unknown\", ke: \"36% eq\", bf: [FD-s], pp: \"OOP barrel T\", sr: \"po 17% covered\"}"}}
+{"street": "Turn", "a": {"action": "check", "message": "check turn on dry, eq 27%", "reasoning": "{vr: \"ln:unknown\", ke: \"40% eq\", bf: [FD-s,paired], pp: \"OOP ck R\"}"}}
+{"street": "Turn", "a": {"action": "call", "message": "call: eq 33% >= price 20%", "reasoning": "{vr: \"ln:unknown\", ke: \"33% eq\", bf: [FD-s,paired], pp: \"OOP ck R\", sr: \"po 20% covered\"}"}}
+{"street": "River", "a": {"action": "check", "message": "check river on dry, eq 21%", "reasoning": "{vr: \"ln:unknown\", ke: \"40% eq\", bf: [FD-h,FD-s,paired], pp: \"OOP showdown\"}"}}
+{"street": "River", "a": {"action": "fold", "message": "fold: eq 16% < price 21%", "reasoning": "{vr: \"ln:unknown\", ke: \"0% eq\", bf: [FD-h,FD-s,paired], pp: \"OOP showdown\"}"}}
+{"street": "Preflop", "a": {"action": "fold", "message": "J3o not in BTN open range", "reasoning": "{vr: \"ln:unknown\", ke: \"0% eq\", bf: [], pp: \"IP see flop\"}"}}
+{"street": "Preflop", "a": {"action": "raise", "message": "open 76s from BTN ~2.2bb", "reasoning": "{vr: \"ln:unknown\", ke: \"45% eq\", bf: [], pp: \"IP see flop\", sr: \"po 22% sized for FE\"}", "amount": 4}}
+{"street": "Flop", "a": {"action": "call", "message": "call: eq 64% >= price 27%", "reasoning": "{vr: \"ln:unknown\", ke: \"65% eq\", bf: [FD-c], pp: \"IP barrel T\", sr: \"po 27% covered\"}"}}
+{"street": "Turn", "a": {"action": "bet", "message": "value bet 49% neutral IP", "reasoning": "{vr: \"ln:unknown\", ke: \"62% eq\", bf: [FD-c,FD-h], pp: \"IP ck R\", sr: \"po 0% sized for FE\"}", "amount": 16}}
+{"street": "River", "a": {"action": "bet", "message": "value bet 55% neutral IP", "reasoning": "{vr: \"ln:unknown\", ke: \"56% eq\", bf: [FD-c,FD-h], pp: \"IP showdown\", sr: \"po 0% sized for FE\"}", "amount": 36}}
+{"street": "Preflop", "a": {"action": "raise", "message": "open AJo from SB ~2.2bb", "reasoning": "{vr: \"ln:unknown\", ke: \"63% eq\", bf: [], pp: \"OOP see flop\", sr: \"po 17% sized for FE\"}", "amount": 5}}
+{"street": "Flop", "a": {"action": "bet", "message": "semibluff bet 71% wet OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"46% eq\", bf: [FD-s], pp: \"OOP barrel T\", sr: \"po 0% sized for FE\"}", "amount": 8}}
+{"street": "Preflop", "a": {"action": "fold", "message": "73o not in CO open range", "reasoning": "{vr: \"ln:unknown\", ke: \"0% eq\", bf: [], pp: \"OOP see flop\"}"}}
+{"street": "Preflop", "a": {"action": "raise", "message": "open 88 from UTG ~2.2bb", "reasoning": "{vr: \"ln:unknown\", ke: \"69% eq\", bf: [], pp: \"OOP see flop\", sr: \"po 40% sized for FE\"}", "amount": 4}}
+{"street": "Flop", "a": {"action": "bet", "message": "value bet 44% neutral OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"64% eq\", bf: [FD-d], pp: \"OOP barrel T\", sr: \"po 0% sized for FE\"}", "amount": 4}}
+{"street": "Turn", "a": {"action": "bet", "message": "semibluff bet 78% neutral OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"50% eq\", bf: [FD-h,FD-d], pp: \"OOP ck R\", sr: \"po 0% sized for FE\"}", "amount": 14}}
+{"street": "River", "a": {"action": "bet", "message": "semibluff bet 85% neutral OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"48% eq\", bf: [FD-h,FD-d], pp: \"OOP showdown\", sr: \"po 0% sized for FE\"}", "amount": 40}}
+{"street": "River", "a": {"action": "call", "message": "call: eq 46% >= price 38%", "reasoning": "{vr: \"ln:unknown\", ke: \"46% eq\", bf: [FD-h,FD-d], pp: \"OOP showdown\", sr: \"po 39% covered\"}"}}
+{"street": "Preflop", "a": {"action": "raise", "message": "open KK from BTN ~2.2bb", "reasoning": "{vr: \"ln:unknown\", ke: \"82% eq\", bf: [], pp: \"IP see flop\", sr: \"po 40% sized for FE\"}", "amount": 4}}
+{"street": "Flop", "a": {"action": "raise", "message": "raise for value, eq 82%", "reasoning": "{vr: \"ln:unknown\", ke: \"82% eq\", bf: [FD-d], pp: \"IP barrel T\", sr: \"po 30% sized for FE\"}", "amount": 23}}
+{"street": "Flop", "a": {"action": "raise", "message": "raise for value, eq 87%", "reasoning": "{vr: \"ln:unknown\", ke: \"88% eq\", bf: [FD-d], pp: \"IP barrel T\", sr: \"po 27% sized for FE\"}", "amount": 139}}
+{"street": "Turn", "a": {"action": "raise", "message": "raise for value, eq 82%", "reasoning": "{vr: \"ln:unknown\", ke: \"83% eq\", bf: [FD-d], pp: \"IP ck R\", sr: \"po 31% sized for FE\"}", "amount": 748}}
+{"street": "Turn", "a": {"action": "call", "message": "call: eq 82% >= price 5%", "reasoning": "{vr: \"ln:unknown\", ke: \"82% eq\", bf: [FD-d], pp: \"IP ck R\", sr: \"po 5% covered\"}"}}
+{"street": "Preflop", "a": {"action": "call", "message": "SB limp A8o", "reasoning": "{vr: \"ln:unknown\", ke: \"45% eq\", bf: [], pp: \"OOP see flop\", sr: \"po 25% covered\"}"}}
+{"street": "Flop", "a": {"action": "bet", "message": "value bet 50% neutral OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"77% eq\", bf: [FD-c], pp: \"OOP barrel T\", sr: \"po 0% sized for FE\"}", "amount": 2}}
+{"street": "Turn", "a": {"action": "bet", "message": "value bet 70% neutral OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"68% eq\", bf: [FD-c], pp: \"OOP ck R\", sr: \"po 0% sized for FE\"}", "amount": 5}}
+{"street": "River", "a": {"action": "bet", "message": "value bet 84% dry OOP", "reasoning": "{vr: \"ln:unknown\", ke: \"72% eq\", bf: [FD-c,FD-h,paired], pp: \"OOP showdown\", sr: \"po 0% sized for FE\"}", "amount": 15}}
+{"street": "Preflop", "a": {"action": "fold", "message": "Q2s not in MP open range", "reasoning": "{vr: \"ln:unknown\", ke: \"0% eq\", bf: [], pp: \"OOP see flop\"}"}}

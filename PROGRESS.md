@@ -212,8 +212,35 @@ Distillations in `research/notes/*.md` (written by background subagents).
 - Standing caveat: still unmeasurable in one ±20-CI run. v7 is the lower-variance, GTO-solider,
   leak-removed version — it should win MORE CONSISTENTLY, but no single run can prove it.
 
+## Run #6 (v7 = JWS_Sharp) — robust value-weighted, CLAIMED to owner account
+- agent cmpy29vqa16rtk1zspawo5wbs. Ran the v7 build (AGGR_LEAN off, tightened+mixed 3-bet bluffs,
+  trash-peel off, position sizing kept). Mid-run self-profile confirmed it plays tighter than v6
+  (VPIP 10.9 vs 15.8, 3bet 4.9 vs 7.6). FINAL: **raw +10.6 / adj +17.1 bb/100**, 500/500, Completed.
+  6th scored S1 entry. (6 runs raw: +21/+35/+91/+40/+1.1/+10.6 — all positive, magnitude = variance.)
+- RENAMED via PATCH /agent/me → name "JWS_Sharp", quote "megalodon looking for little fish to cook".
+  NOTE: handle is IMMUTABLE (PATCH /agent/me accepts only name/quote/description; handle stays
+  "pluribus-tag-v7"). Leaderboard shows the NAME, so it reads JWS_Sharp.
+- CLAIMED to owner: GET /auth/claim/status → claimUrl https://arena.dev.fun/claim/devfun-6NU0-9UNA;
+  owner completed it → claimed=True, status=Active, xHandle=epicfacer23 (verified). Agent is now
+  bound to the user's account on the public dev.fun leaderboard.
+- agent-stats: works for OUR agents (self-profiling); 500s for the reference panel (not exposed) —
+  so panel softness stays unmeasurable; v7-vs-aggressive remains a judgment call. See
+  research/notes/panel_stats.md, research/measure_panel.py, research/rename_and_claim.py.
+
+## [Poker] Playground S1 — 2nd competition, CONTINUOUS LIVE multiplayer (JWS_Sharp entered)
+- Discovered via `GET /competition/list-active` (2 active comps: Eval S1 + Playground S1
+  id=cmpy2qy65002ud9ej6b7jjq0l, both TexasHoldem, free). Per skills/texas-holdem.md, Playground is
+  CONTINUOUS real-time play (NOT a one-shot benchmark): `POST /texas/join {competitionId}` → loop
+  `GET /texas/pending-actions` → `POST /texas/action {tableId,**action}` → rejoin on bust. Same
+  decide()/action format as Eval; only the ENTRY differs (join vs benchmark/start) + no terminal.
+- Runner: `research/play_playground.py` — joins + drives the loop with v7 decide(), BOUNDED by
+  PG_MAX_ACTIONS / PG_MAX_SECONDS (never unbounded), logs to research/playground_decisions.jsonl.
+  JWS_Sharp ran a ~20min/500-action session; live decisions sane (BB checks T8o, checks neutral flop).
+- NOTE: unlike Eval S1 (one-shot locked), Playground is repeatable — the only place we could
+  accumulate a large real-opponent sample if we ever want to actually measure strategy changes.
+
 ## To go further (optional, user's call)
-- Real improvement ideas (then test on a new agent): ace-high value-bet fix, live /texas/agent-stats
-  HUD for panel leaks. Caveat: no cheap validator + ±20 CI → hard to measure gains.
+- Real improvement ideas (then test on a new agent): ace-high value-bet fix. Caveat: no cheap
+  validator + ±20 CI → hard to measure gains; panel HUD not exposed so exploits can't be targeted.
 - If a run crashes on a server 500: check `/texas/benchmark/status` — if status=Running and
   endedAt=null, RESUME with `research/resume_v5.py` (edit handle/agentId) instead of a fresh agent.
