@@ -34,7 +34,12 @@ CREDS_PATH = Path(".arena-credentials")
 # re-registration fails so a transient 5xx can't leave the user keyless.
 CREDS_BACKUP_PATH = Path(".arena-credentials.rejected")
 STATE_PATH = Path(".arena-poker-state")
-RETRY_MAX = 3
+# RETRY_MAX raised 3→8 and backoff capped (BACKOFF_CAP): the Arena S1 server has
+# intermittent sustained 500 windows on POST /texas/action that crashed two full
+# benchmark runs (v4 @ hand 17, v5 @ hand 297). 3 retries ≈ 3.5s coverage was too
+# short; 8 retries with capped backoff (0.5,1,2,4,8,8,8) ≈ 31s absorbs the burst.
+RETRY_MAX = 8
+BACKOFF_CAP = 8.0
 
 
 def _move_creds_aside() -> bool:
@@ -142,7 +147,7 @@ class ArenaClient:
             except httpx.HTTPError as e:
                 last_exc = e
                 time.sleep(backoff)
-                backoff *= 2
+                backoff = min(backoff * 2, BACKOFF_CAP)
                 continue
             try:
                 body = r.json()
@@ -156,11 +161,11 @@ class ArenaClient:
                 except ValueError:
                     wait = backoff
                 time.sleep(max(wait, 0.0))
-                backoff *= 2
+                backoff = min(backoff * 2, BACKOFF_CAP)
                 continue
             if r.status_code >= 500 and attempt < RETRY_MAX - 1:
                 time.sleep(backoff)
-                backoff *= 2
+                backoff = min(backoff * 2, BACKOFF_CAP)
                 continue
             if not r.is_success:
                 raise ArenaError(r.status_code, body, where=f"{method} {path}")

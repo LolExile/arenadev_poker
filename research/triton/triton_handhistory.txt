@@ -1,0 +1,2440 @@
+Triton Hand #1: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 2
+  Seat 1: Leon Sturm       (6775000 chips) [Ah Ac]
+  Seat 2: Danny Tang       (7050000 chips) [7d 3s]
+  Seat 3: Cong Pham        (4025000 chips) [8h 3d]
+  Seat 4: Wang Ye          (6425000 chips) [Tc 6s]
+  Seat 5: Kiat Lee         (1500000 chips) [6c 5d]
+  Seat 6: Alex Kulev       (1800000 chips) [Kd 6d]
+  Seat 7: Patrik Antonius  (3250000 chips) [5s 4d]
+  Seat 8: Klemens Roiter   (4600000 chips) [Jc 7s]
+  Seat 9: Dominykas Mikolaitis (4325000 chips) [Jh 4s]
+  *** PREFLOP ***
+    Wang Ye: posts ante 125000
+    Cong Pham: posts SB 50000
+    Wang Ye: posts BB 125000
+    Kiat Lee: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 250000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: calls 125000
+  *** FLOP *** [2h 8s 2d]
+    Wang Ye: checks
+    Leon Sturm: bets 250000
+    Wang Ye: folds
+  *** WIN *** Leon Sturm wins 925000
+
+Triton Hand #2: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 3
+  Seat 1: Leon Sturm       (7200000 chips) [6c 2s]
+  Seat 2: Danny Tang       (7050000 chips) [Ad Jc]
+  Seat 3: Cong Pham        (3975000 chips) [Jd Td]
+  Seat 4: Wang Ye          (6050000 chips) [4d 2c]
+  Seat 5: Kiat Lee         (1500000 chips) [9s 3h]
+  Seat 6: Alex Kulev       (1800000 chips) [4c 2d]
+  Seat 7: Patrik Antonius  (3250000 chips) [8d 4h]
+  Seat 8: Klemens Roiter   (4600000 chips) [Js 9d]
+  Seat 9: Dominykas Mikolaitis (4325000 chips) [6h 5d]
+  *** PREFLOP ***
+    Kiat Lee: posts ante 125000
+    Wang Ye: posts SB 50000
+    Kiat Lee: posts BB 125000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: raises to 250000
+    Cong Pham: calls 250000
+    Wang Ye: folds
+    Kiat Lee: folds
+  *** FLOP *** [5s 9c 5c]
+    Danny Tang: checks
+    Cong Pham: checks
+  *** TURN *** [5s 9c 5c Ks]
+    Danny Tang: checks
+    Cong Pham: checks
+  *** RIVER *** [5s 9c 5c Ks 7s]
+    Danny Tang: checks
+    Cong Pham: bets 250000
+    Danny Tang: folds
+  *** WIN *** Cong Pham wins 1050000
+
+Triton Hand #3: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 4
+  Seat 1: Leon Sturm       (7200000 chips) [Js 3h]
+  Seat 2: Danny Tang       (6800000 chips) [Tc 5d]
+  Seat 3: Cong Pham        (4525000 chips) [Kh 7c]
+  Seat 4: Wang Ye          (6000000 chips) [9s 6c]
+  Seat 5: Kiat Lee         (1250000 chips) [Jd 4h]
+  Seat 6: Alex Kulev       (1800000 chips) [9c 3d]
+  Seat 7: Patrik Antonius  (3250000 chips) [8d 7d]
+  Seat 8: Klemens Roiter   (4600000 chips) [Ac Kd]
+  Seat 9: Dominykas Mikolaitis (4325000 chips) [Jc 6h]
+  *** PREFLOP ***
+    Alex Kulev: posts ante 125000
+    Kiat Lee: posts SB 50000
+    Alex Kulev: posts BB 125000
+    Patrik Antonius: folds
+    Klemens Roiter: raises to 250000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: folds
+    Alex Kulev: folds
+  *** WIN *** Klemens Roiter wins 550000
+
+Triton Hand #4: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 5
+  Seat 1: Leon Sturm       (7200000 chips) [Tc 5s]
+  Seat 2: Danny Tang       (6800000 chips) [7h 5d]
+  Seat 3: Cong Pham        (4525000 chips) [Kh 8h]
+  Seat 4: Wang Ye          (6000000 chips) [6s 2d]
+  Seat 5: Kiat Lee         (1200000 chips) [7s 3h]
+  Seat 6: Alex Kulev       (1550000 chips) [5c 3c]
+  Seat 7: Patrik Antonius  (3250000 chips) [Th 9d]
+  Seat 8: Klemens Roiter   (4900000 chips) [As 9h]
+  Seat 9: Dominykas Mikolaitis (4325000 chips) [Ac 2h]
+  *** PREFLOP ***
+    Patrik Antonius: posts ante 125000
+    Alex Kulev: posts SB 50000
+    Patrik Antonius: posts BB 125000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: folds
+    Alex Kulev: raises to 225000
+    Patrik Antonius: calls 150000
+  *** FLOP *** [7d 2c Td]
+    Alex Kulev: bets 175000
+    Patrik Antonius: raises to 450000
+    Alex Kulev: folds
+  *** WIN *** Patrik Antonius wins 1300000
+
+Triton Hand #5: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 6
+  Seat 1: Leon Sturm       (7200000 chips) [Qc 7d]
+  Seat 2: Danny Tang       (6800000 chips) [Kc 2c]
+  Seat 3: Cong Pham        (4525000 chips) [Ks 3c]
+  Seat 4: Wang Ye          (6000000 chips) [Kh Js]
+  Seat 5: Kiat Lee         (1200000 chips) [9d 6h]
+  Seat 6: Alex Kulev       (1100000 chips) [9c 4d]
+  Seat 7: Patrik Antonius  (3700000 chips) [7s 5h]
+  Seat 8: Klemens Roiter   (4900000 chips) [Ah Ts]
+  Seat 9: Dominykas Mikolaitis (4325000 chips) [Jc 7h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 125000
+    Patrik Antonius: posts SB 50000
+    Klemens Roiter: posts BB 125000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: raises to 250000
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: calls 125000
+  *** FLOP *** [8c 4h 4c]
+    Klemens Roiter: checks
+    Danny Tang: bets 200000
+    Klemens Roiter: calls 200000
+  *** TURN *** [8c 4h 4c Ad]
+    Klemens Roiter: checks
+    Danny Tang: bets 725000
+    Klemens Roiter: calls 725000
+  *** RIVER *** [8c 4h 4c Ad 8h]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** WIN *** Klemens Roiter wins 2525000
+
+Triton Hand #6: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 7
+  Seat 1: Leon Sturm       (7200000 chips) [Qh 2d]
+  Seat 2: Danny Tang       (5625000 chips) [Jh 3h]
+  Seat 3: Cong Pham        (4525000 chips) [7s 2s]
+  Seat 4: Wang Ye          (6000000 chips) [8h 3d]
+  Seat 5: Kiat Lee         (1200000 chips) [Tc 4s]
+  Seat 6: Alex Kulev       (1100000 chips) [Th 9c]
+  Seat 7: Patrik Antonius  (3650000 chips) [Ah 9s]
+  Seat 8: Klemens Roiter   (6125000 chips) [Qd 6d]
+  Seat 9: Dominykas Mikolaitis (4325000 chips) [Td 5s]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 125000
+    Klemens Roiter: posts SB 50000
+    Dominykas Mikolaitis: posts BB 125000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: folds
+    Alex Kulev: folds
+    Patrik Antonius: raises to 275000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+  *** WIN *** Patrik Antonius wins 575000
+
+Triton Hand #7: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 8
+  Seat 1: Leon Sturm       (7200000 chips) [Qd 4c]
+  Seat 2: Danny Tang       (5625000 chips) [8s 6s]
+  Seat 3: Cong Pham        (4525000 chips) [7c 5d]
+  Seat 4: Wang Ye          (6000000 chips) [Jd 2s]
+  Seat 5: Kiat Lee         (1200000 chips) [5h 5c]
+  Seat 6: Alex Kulev       (1100000 chips) [Kh 8d]
+  Seat 7: Patrik Antonius  (3950000 chips) [Qs 8h]
+  Seat 8: Klemens Roiter   (6075000 chips) [6c 2c]
+  Seat 9: Dominykas Mikolaitis (4075000 chips) [9d 7h]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 125000
+    Dominykas Mikolaitis: posts SB 50000
+    Leon Sturm: posts BB 125000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: raises to 825000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+  *** WIN *** Kiat Lee wins 1125000
+
+Triton Hand #8: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 9
+  Seat 1: Leon Sturm       (6950000 chips) [Jc 7s]
+  Seat 2: Danny Tang       (5625000 chips) [Kc Tc]
+  Seat 3: Cong Pham        (4525000 chips) [Ah 3h]
+  Seat 4: Wang Ye          (6000000 chips) [Qd 8d]
+  Seat 5: Kiat Lee         (1500000 chips) [8s 2s]
+  Seat 6: Alex Kulev       (1100000 chips) [6d 5h]
+  Seat 7: Patrik Antonius  (3950000 chips) [3c 3s]
+  Seat 8: Klemens Roiter   (6075000 chips) [Qc 4c]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [8c 2d]
+  *** PREFLOP ***
+    Danny Tang: posts ante 125000
+    Leon Sturm: posts SB 50000
+    Danny Tang: posts BB 125000
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: calls 75000
+    Danny Tang: checks
+  *** FLOP *** [Ks 4s 9h]
+    Leon Sturm: bets 125000
+    Danny Tang: calls 125000
+  *** TURN *** [Ks 4s 9h 2h]
+    Leon Sturm: checks
+    Danny Tang: bets 425000
+    Leon Sturm: folds
+  *** WIN *** Danny Tang wins 1050000
+
+Triton Hand #9: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 1
+  Seat 1: Leon Sturm       (6700000 chips) [8d 7d]
+  Seat 2: Danny Tang       (5875000 chips) [3d 2h]
+  Seat 3: Cong Pham        (4525000 chips) [9s 4d]
+  Seat 4: Wang Ye          (6000000 chips) [7s 4s]
+  Seat 5: Kiat Lee         (1500000 chips) [As Jc]
+  Seat 6: Alex Kulev       (1100000 chips) [Jh 5d]
+  Seat 7: Patrik Antonius  (3950000 chips) [Ks 2c]
+  Seat 8: Klemens Roiter   (6075000 chips) [9d 4c]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [Kd 4h]
+  *** PREFLOP ***
+    Cong Pham: posts ante 125000
+    Danny Tang: posts SB 50000
+    Cong Pham: posts BB 125000
+    Wang Ye: folds
+    Kiat Lee: raises to 1175000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+  *** WIN *** Kiat Lee wins 1475000
+
+Triton Hand #10: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 2
+  Seat 1: Leon Sturm       (6700000 chips) [Jh 5s]
+  Seat 2: Danny Tang       (5825000 chips) [Jd 4s]
+  Seat 3: Cong Pham        (4275000 chips) [Kh 5h]
+  Seat 4: Wang Ye          (6000000 chips) [6d 5d]
+  Seat 5: Kiat Lee         (1800000 chips) [Ah 8s]
+  Seat 6: Alex Kulev       (1100000 chips) [Ad Qh]
+  Seat 7: Patrik Antonius  (3950000 chips) [Qc 4c]
+  Seat 8: Klemens Roiter   (6075000 chips) [Ac 9s]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [Tc 7s]
+  *** PREFLOP ***
+    Wang Ye: posts ante 125000
+    Cong Pham: posts SB 50000
+    Wang Ye: posts BB 125000
+    Kiat Lee: folds
+    Alex Kulev: raises to 975000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+  *** WIN *** Alex Kulev wins 1275000
+
+Triton Hand #11: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 3
+  Seat 1: Leon Sturm       (6700000 chips) [7d 5d]
+  Seat 2: Danny Tang       (5825000 chips) [Tc 4d]
+  Seat 3: Cong Pham        (4225000 chips) [3c 2d]
+  Seat 4: Wang Ye          (5750000 chips) [Kd 7s]
+  Seat 5: Kiat Lee         (1800000 chips) [Qc 5c]
+  Seat 6: Alex Kulev       (1400000 chips) [4c 4s]
+  Seat 7: Patrik Antonius  (3950000 chips) [Kc 6s]
+  Seat 8: Klemens Roiter   (6075000 chips) [6c 2c]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [Qh 9d]
+  *** PREFLOP ***
+    Kiat Lee: posts ante 125000
+    Wang Ye: posts SB 50000
+    Kiat Lee: posts BB 125000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 250000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: calls 125000
+  *** FLOP *** [Qs Js Qd]
+    Kiat Lee: checks
+    Leon Sturm: bets 125000
+    Kiat Lee: calls 125000
+  *** TURN *** [Qs Js Qd Ah]
+    Kiat Lee: checks
+    Leon Sturm: bets 275000
+    Kiat Lee: calls 275000
+  *** RIVER *** [Qs Js Qd Ah Th]
+    Kiat Lee: checks
+    Leon Sturm: bets 2000000
+    Kiat Lee: folds
+  *** WIN *** Leon Sturm wins 3475000
+
+Triton Hand #12: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 4
+  Seat 1: Leon Sturm       (7525000 chips) [Js 5c]
+  Seat 2: Danny Tang       (5825000 chips) [7d 5h]
+  Seat 3: Cong Pham        (4225000 chips) [Kc 3d]
+  Seat 4: Wang Ye          (5700000 chips) [Tc 5s]
+  Seat 5: Kiat Lee         (1025000 chips) [Qd 4d]
+  Seat 6: Alex Kulev       (1400000 chips) [Ad Ks]
+  Seat 7: Patrik Antonius  (3950000 chips) [Ah 4h]
+  Seat 8: Klemens Roiter   (6075000 chips) [Jh 9d]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [6c 4s]
+  *** PREFLOP ***
+    Alex Kulev: posts ante 125000
+    Kiat Lee: posts SB 50000
+    Alex Kulev: posts BB 125000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Kiat Lee: all-in 975000
+    Alex Kulev: calls 900000
+  *** FLOP *** [Ac Th 8d]
+  *** TURN *** [Ac Th 8d 2h]
+  *** RIVER *** [Ac Th 8d 2h 8c]
+  *** WIN *** Alex Kulev wins 2175000
+
+Triton Hand #13: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 4
+  Seat 1: Leon Sturm       (7525000 chips) [9s 4d]
+  Seat 2: Danny Tang       (5825000 chips) [5c 4h]
+  Seat 3: Cong Pham        (4225000 chips) [As 8s]
+  Seat 4: Wang Ye          (5700000 chips) [Ks 8h]
+  Seat 6: Alex Kulev       (2425000 chips) [Js Ts]
+  Seat 7: Patrik Antonius  (3950000 chips) [9h 5h]
+  Seat 8: Klemens Roiter   (6075000 chips) [Qd 9d]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [Ah 5s]
+  *** PREFLOP ***
+    Patrik Antonius: posts ante 125000
+    Alex Kulev: posts SB 50000
+    Patrik Antonius: posts BB 125000
+    Klemens Roiter: raises to 250000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+  *** WIN *** Klemens Roiter wins 550000
+
+Triton Hand #14: NLHE (50000/125000) ante 125000 - 9-max - dealer seat 6
+  Seat 1: Leon Sturm       (7525000 chips) [Ad 4c]
+  Seat 2: Danny Tang       (5825000 chips) [5s 3s]
+  Seat 3: Cong Pham        (4225000 chips) [5h 2d]
+  Seat 4: Wang Ye          (5700000 chips) [Ah 4s]
+  Seat 6: Alex Kulev       (2375000 chips) [Kc 4d]
+  Seat 7: Patrik Antonius  (3700000 chips) [Jc 5d]
+  Seat 8: Klemens Roiter   (6375000 chips) [5c 3h]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [Th 6h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 125000
+    Patrik Antonius: posts SB 50000
+    Klemens Roiter: posts BB 125000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 250000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: calls 125000
+  *** FLOP *** [7c 8c 9h]
+    Klemens Roiter: checks
+    Wang Ye: bets 150000
+    Klemens Roiter: folds
+  *** WIN *** Wang Ye wins 825000
+
+Triton Hand #15: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 7
+  Seat 1: Leon Sturm       (7525000 chips) [8h 6c]
+  Seat 2: Danny Tang       (5825000 chips) [Jd 9c]
+  Seat 3: Cong Pham        (4225000 chips) [Ac Kd]
+  Seat 4: Wang Ye          (6125000 chips) [8s 2d]
+  Seat 6: Alex Kulev       (2375000 chips) [Ad 7h]
+  Seat 7: Patrik Antonius  (3650000 chips) [Kc 6s]
+  Seat 8: Klemens Roiter   (6000000 chips) [7c 5s]
+  Seat 9: Dominykas Mikolaitis (4025000 chips) [Ks Qs]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 150000
+    Klemens Roiter: posts SB 75000
+    Dominykas Mikolaitis: posts BB 150000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: raises to 325000
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: calls 175000
+  *** FLOP *** [8c 2s 3s]
+    Dominykas Mikolaitis: checks
+    Cong Pham: bets 375000
+    Dominykas Mikolaitis: calls 375000
+  *** TURN *** [8c 2s 3s Qc]
+    Dominykas Mikolaitis: checks
+    Cong Pham: bets 550000
+    Dominykas Mikolaitis: raises to 1400000
+    Cong Pham: folds
+  *** WIN *** Dominykas Mikolaitis wins 3575000
+
+Triton Hand #16: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 8
+  Seat 1: Leon Sturm       (7525000 chips) [Qc 5s]
+  Seat 2: Danny Tang       (5825000 chips) [Kh 6h]
+  Seat 3: Cong Pham        (2975000 chips) [Qd 5h]
+  Seat 4: Wang Ye          (6125000 chips) [5c 2d]
+  Seat 6: Alex Kulev       (2375000 chips) [Kc 8s]
+  Seat 7: Patrik Antonius  (3650000 chips) [Qs 8d]
+  Seat 8: Klemens Roiter   (5925000 chips) [Ks 5d]
+  Seat 9: Dominykas Mikolaitis (5350000 chips) [Ts 3s]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 150000
+    Dominykas Mikolaitis: posts SB 75000
+    Leon Sturm: posts BB 150000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: calls 75000
+    Leon Sturm: checks
+  *** FLOP *** [Ac Kd Ah]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: checks
+  *** TURN *** [Ac Kd Ah 3h]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: checks
+  *** RIVER *** [Ac Kd Ah 3h 6d]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: checks
+  *** WIN *** Dominykas Mikolaitis wins 450000
+
+Triton Hand #17: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 9
+  Seat 1: Leon Sturm       (7225000 chips) [Th 7s]
+  Seat 2: Danny Tang       (5825000 chips) [9s 4s]
+  Seat 3: Cong Pham        (2975000 chips) [5c 2s]
+  Seat 4: Wang Ye          (6125000 chips) [Qs 3h]
+  Seat 6: Alex Kulev       (2375000 chips) [8d 5d]
+  Seat 7: Patrik Antonius  (3650000 chips) [Kc Qc]
+  Seat 8: Klemens Roiter   (5925000 chips) [Ac 7d]
+  Seat 9: Dominykas Mikolaitis (5650000 chips) [Tc 2h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 150000
+    Leon Sturm: posts SB 75000
+    Danny Tang: posts BB 150000
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: raises to 300000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Patrik Antonius wins 675000
+
+Triton Hand #18: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 1
+  Seat 1: Leon Sturm       (7150000 chips) [6h 2d]
+  Seat 2: Danny Tang       (5525000 chips) [Qh Jh]
+  Seat 3: Cong Pham        (2975000 chips) [8d 6c]
+  Seat 4: Wang Ye          (6125000 chips) [3s 3h]
+  Seat 6: Alex Kulev       (2375000 chips) [Ks 5d]
+  Seat 7: Patrik Antonius  (4025000 chips) [7s 2c]
+  Seat 8: Klemens Roiter   (5925000 chips) [Ah 9d]
+  Seat 9: Dominykas Mikolaitis (5650000 chips) [6s 3d]
+  *** PREFLOP ***
+    Cong Pham: posts ante 150000
+    Danny Tang: posts SB 75000
+    Cong Pham: posts BB 150000
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: raises to 300000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: calls 225000
+    Cong Pham: calls 150000
+  *** FLOP *** [As 9h Qs]
+    Danny Tang: checks
+    Cong Pham: checks
+    Klemens Roiter: bets 250000
+    Danny Tang: calls 250000
+    Cong Pham: folds
+  *** TURN *** [As 9h Qs 7d]
+    Danny Tang: checks
+    Klemens Roiter: bets 1550000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 3100000
+
+Triton Hand #19: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 2
+  Seat 1: Leon Sturm       (7150000 chips) [Ac 4d]
+  Seat 2: Danny Tang       (4975000 chips) [6c 4h]
+  Seat 3: Cong Pham        (2525000 chips) [9c 8d]
+  Seat 4: Wang Ye          (6125000 chips) [8s 6d]
+  Seat 6: Alex Kulev       (2375000 chips) [8h 6s]
+  Seat 7: Patrik Antonius  (4025000 chips) [Kd 8c]
+  Seat 8: Klemens Roiter   (6925000 chips) [9d 3d]
+  Seat 9: Dominykas Mikolaitis (5650000 chips) [Jc 2d]
+  *** PREFLOP ***
+    Wang Ye: posts ante 150000
+    Cong Pham: posts SB 75000
+    Wang Ye: posts BB 150000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 300000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: calls 150000
+  *** FLOP *** [3s 7h 2h]
+    Wang Ye: checks
+    Leon Sturm: bets 225000
+    Wang Ye: raises to 850000
+    Leon Sturm: calls 625000
+  *** TURN *** [3s 7h 2h Qd]
+    Wang Ye: checks
+    Leon Sturm: bets 825000
+    Wang Ye: folds
+  *** WIN *** Leon Sturm wins 3350000
+
+Triton Hand #20: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 3
+  Seat 1: Leon Sturm       (8525000 chips) [Kd 6c]
+  Seat 2: Danny Tang       (4975000 chips) [Qh 6h]
+  Seat 3: Cong Pham        (2450000 chips) [Ac 9d]
+  Seat 4: Wang Ye          (4825000 chips) [Ah 9c]
+  Seat 6: Alex Kulev       (2375000 chips) [Qd Js]
+  Seat 7: Patrik Antonius  (4025000 chips) [8h 4h]
+  Seat 8: Klemens Roiter   (6925000 chips) [Jc 6s]
+  Seat 9: Dominykas Mikolaitis (5650000 chips) [Ks 8s]
+  *** PREFLOP ***
+    Alex Kulev: posts ante 150000
+    Wang Ye: posts SB 75000
+    Alex Kulev: posts BB 150000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: raises to 300000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 1225000
+    Alex Kulev: folds
+    Dominykas Mikolaitis: folds
+  *** WIN *** Wang Ye wins 1900000
+
+Triton Hand #21: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 4
+  Seat 1: Leon Sturm       (8525000 chips) [Qh 6h]
+  Seat 2: Danny Tang       (4975000 chips) [7s 6c]
+  Seat 3: Cong Pham        (2450000 chips) [6d 5c]
+  Seat 4: Wang Ye          (5425000 chips) [Ks 4s]
+  Seat 6: Alex Kulev       (2075000 chips) [7h 2c]
+  Seat 7: Patrik Antonius  (4025000 chips) [9s 4h]
+  Seat 8: Klemens Roiter   (6925000 chips) [8d 8s]
+  Seat 9: Dominykas Mikolaitis (5350000 chips) [Th Tc]
+  *** PREFLOP ***
+    Patrik Antonius: posts ante 150000
+    Alex Kulev: posts SB 75000
+    Patrik Antonius: posts BB 150000
+    Klemens Roiter: raises to 300000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+  *** WIN *** Klemens Roiter wins 675000
+
+Triton Hand #22: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 6
+  Seat 1: Leon Sturm       (8525000 chips) [Qd 9h]
+  Seat 2: Danny Tang       (4975000 chips) [8d 5d]
+  Seat 3: Cong Pham        (2450000 chips) [7h 2h]
+  Seat 4: Wang Ye          (5425000 chips) [3s 3h]
+  Seat 6: Alex Kulev       (2000000 chips) [9d 6d]
+  Seat 7: Patrik Antonius  (3725000 chips) [7s 5h]
+  Seat 8: Klemens Roiter   (7300000 chips) [4c 2s]
+  Seat 9: Dominykas Mikolaitis (5350000 chips) [Ks 4d]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 150000
+    Patrik Antonius: posts SB 75000
+    Klemens Roiter: posts BB 150000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 300000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+  *** WIN *** Wang Ye wins 675000
+
+Triton Hand #23: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 7
+  Seat 1: Leon Sturm       (8525000 chips) [Ts Tc]
+  Seat 2: Danny Tang       (4975000 chips) [Jh 8s]
+  Seat 3: Cong Pham        (2450000 chips) [Ah 7d]
+  Seat 4: Wang Ye          (5800000 chips) [Qc 3h]
+  Seat 6: Alex Kulev       (2000000 chips) [Kh 8d]
+  Seat 7: Patrik Antonius  (3650000 chips) [Js 4h]
+  Seat 8: Klemens Roiter   (7000000 chips) [Ad 7h]
+  Seat 9: Dominykas Mikolaitis (5350000 chips) [2d 2h]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 150000
+    Klemens Roiter: posts SB 75000
+    Dominykas Mikolaitis: posts BB 150000
+    Leon Sturm: raises to 300000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: calls 150000
+  *** FLOP *** [4s 4d 5c]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: bets 225000
+    Dominykas Mikolaitis: calls 225000
+  *** TURN *** [4s 4d 5c 3d]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: bets 950000
+    Dominykas Mikolaitis: raises to 2000000
+    Leon Sturm: folds
+  *** WIN *** Dominykas Mikolaitis wins 4225000
+
+Triton Hand #24: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 8
+  Seat 1: Leon Sturm       (7050000 chips) [8d 6d]
+  Seat 2: Danny Tang       (4975000 chips) [3h 2h]
+  Seat 3: Cong Pham        (2450000 chips) [Js 7d]
+  Seat 4: Wang Ye          (5800000 chips) [Kd Qh]
+  Seat 6: Alex Kulev       (2000000 chips) [5c 4d]
+  Seat 7: Patrik Antonius  (3650000 chips) [Ts 3s]
+  Seat 8: Klemens Roiter   (6925000 chips) [Kc 4c]
+  Seat 9: Dominykas Mikolaitis (6900000 chips) [8c 5h]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 150000
+    Dominykas Mikolaitis: posts SB 75000
+    Leon Sturm: posts BB 150000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 300000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: calls 150000
+  *** FLOP *** [Qd Jd 3c]
+    Leon Sturm: checks
+    Wang Ye: bets 275000
+    Leon Sturm: calls 275000
+  *** TURN *** [Qd Jd 3c 4h]
+    Leon Sturm: checks
+    Wang Ye: bets 950000
+    Leon Sturm: folds
+  *** WIN *** Wang Ye wins 2325000
+
+Triton Hand #25: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 9
+  Seat 1: Leon Sturm       (6325000 chips) [Qc 3d]
+  Seat 2: Danny Tang       (4975000 chips) [Jd 5d]
+  Seat 3: Cong Pham        (2450000 chips) [Jh Ts]
+  Seat 4: Wang Ye          (6600000 chips) [Qs Qh]
+  Seat 6: Alex Kulev       (2000000 chips) [8c 4c]
+  Seat 7: Patrik Antonius  (3650000 chips) [Js 3c]
+  Seat 8: Klemens Roiter   (6925000 chips) [Jc 7c]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [Kd 2c]
+  *** PREFLOP ***
+    Danny Tang: posts ante 150000
+    Leon Sturm: posts SB 75000
+    Danny Tang: posts BB 150000
+    Cong Pham: folds
+    Wang Ye: raises to 300000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Wang Ye wins 675000
+
+Triton Hand #26: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 1
+  Seat 1: Leon Sturm       (6250000 chips) [9s 2d]
+  Seat 2: Danny Tang       (4675000 chips) [6d 5s]
+  Seat 3: Cong Pham        (2450000 chips) [Kd 2h]
+  Seat 4: Wang Ye          (6975000 chips) [Qc 7d]
+  Seat 6: Alex Kulev       (2000000 chips) [Jc Tc]
+  Seat 7: Patrik Antonius  (3650000 chips) [Qd 4s]
+  Seat 8: Klemens Roiter   (6925000 chips) [Qh 5d]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [7h 3c]
+  *** PREFLOP ***
+    Cong Pham: posts ante 150000
+    Danny Tang: posts SB 75000
+    Cong Pham: posts BB 150000
+    Wang Ye: folds
+    Alex Kulev: raises to 300000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+  *** WIN *** Alex Kulev wins 675000
+
+Triton Hand #27: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 2
+  Seat 1: Leon Sturm       (6250000 chips) [Ac 8c]
+  Seat 2: Danny Tang       (4600000 chips) [As 4c]
+  Seat 3: Cong Pham        (2150000 chips) [6c 6d]
+  Seat 4: Wang Ye          (6975000 chips) [7h 3c]
+  Seat 6: Alex Kulev       (2375000 chips) [4h 4d]
+  Seat 7: Patrik Antonius  (3650000 chips) [Qc 8s]
+  Seat 8: Klemens Roiter   (6925000 chips) [3h 2s]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [Jc 5d]
+  *** PREFLOP ***
+    Wang Ye: posts ante 150000
+    Cong Pham: posts SB 75000
+    Wang Ye: posts BB 150000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 300000
+    Danny Tang: folds
+    Cong Pham: all-in 2075000
+    Wang Ye: folds
+    Leon Sturm: calls 1850000
+  *** FLOP *** [9c 2h 7s]
+  *** TURN *** [9c 2h 7s Qh]
+  *** RIVER *** [9c 2h 7s Qh Th]
+  *** WIN *** Cong Pham wins 4600000
+
+Triton Hand #28: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 3
+  Seat 1: Leon Sturm       (4100000 chips) [8h 3d]
+  Seat 2: Danny Tang       (4600000 chips) [Jc Jd]
+  Seat 3: Cong Pham        (4600000 chips) [Ad 4d]
+  Seat 4: Wang Ye          (6675000 chips) [9h 6s]
+  Seat 6: Alex Kulev       (2375000 chips) [Th 8s]
+  Seat 7: Patrik Antonius  (3650000 chips) [3c 2h]
+  Seat 8: Klemens Roiter   (6925000 chips) [Jh 6c]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [As 2c]
+  *** PREFLOP ***
+    Alex Kulev: posts ante 150000
+    Wang Ye: posts SB 75000
+    Alex Kulev: posts BB 150000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: raises to 325000
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: calls 175000
+  *** FLOP *** [8c 2d Ac]
+    Alex Kulev: checks
+    Danny Tang: bets 225000
+    Alex Kulev: calls 225000
+  *** TURN *** [8c 2d Ac Kh]
+    Alex Kulev: checks
+    Danny Tang: checks
+  *** RIVER *** [8c 2d Ac Kh 7c]
+    Alex Kulev: checks
+    Danny Tang: checks
+  *** WIN *** Danny Tang wins 1325000
+
+Triton Hand #29: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 4
+  Seat 1: Leon Sturm       (4100000 chips) [Kd Qs]
+  Seat 2: Danny Tang       (5375000 chips) [Td 9h]
+  Seat 3: Cong Pham        (4600000 chips) [9c 8h]
+  Seat 4: Wang Ye          (6600000 chips) [6s 3d]
+  Seat 6: Alex Kulev       (1675000 chips) [7d 3c]
+  Seat 7: Patrik Antonius  (3650000 chips) [Ts 8c]
+  Seat 8: Klemens Roiter   (6925000 chips) [4h 2h]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [9s 8s]
+  *** PREFLOP ***
+    Patrik Antonius: posts ante 150000
+    Alex Kulev: posts SB 75000
+    Patrik Antonius: posts BB 150000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 300000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: folds
+    Patrik Antonius: folds
+  *** WIN *** Leon Sturm wins 675000
+
+Triton Hand #30: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 6
+  Seat 1: Leon Sturm       (4475000 chips) [Qh 8h]
+  Seat 2: Danny Tang       (5375000 chips) [5s 2h]
+  Seat 3: Cong Pham        (4600000 chips) [Qs 2d]
+  Seat 4: Wang Ye          (6600000 chips) [Kc Kh]
+  Seat 6: Alex Kulev       (1600000 chips) [Th 5h]
+  Seat 7: Patrik Antonius  (3350000 chips) [Ac 4h]
+  Seat 8: Klemens Roiter   (6925000 chips) [Ad 5d]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [8d 3h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 150000
+    Patrik Antonius: posts SB 75000
+    Klemens Roiter: posts BB 150000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 300000
+    Alex Kulev: folds
+    Patrik Antonius: folds
+    Klemens Roiter: calls 150000
+  *** FLOP *** [6c Jc 9d]
+    Klemens Roiter: checks
+    Wang Ye: bets 450000
+    Klemens Roiter: folds
+  *** WIN *** Wang Ye wins 1275000
+
+Triton Hand #31: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 7
+  Seat 1: Leon Sturm       (4475000 chips) [Ad 9s]
+  Seat 2: Danny Tang       (5375000 chips) [Jc 4s]
+  Seat 3: Cong Pham        (4600000 chips) [7c 5s]
+  Seat 4: Wang Ye          (7125000 chips) [Td 6d]
+  Seat 6: Alex Kulev       (1600000 chips) [Ks Jd]
+  Seat 7: Patrik Antonius  (3275000 chips) [Qc Ts]
+  Seat 8: Klemens Roiter   (6475000 chips) [9c 5h]
+  Seat 9: Dominykas Mikolaitis (6825000 chips) [As Jh]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 150000
+    Klemens Roiter: posts SB 75000
+    Dominykas Mikolaitis: posts BB 150000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Alex Kulev: raises to 1500000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: all-in 6525000
+    Alex Kulev: all-in 100000
+  *** FLOP *** [Qs 9h 8s]
+  *** TURN *** [Qs 9h 8s 4c]
+  *** RIVER *** [Qs 9h 8s 4c 6c]
+  *** WIN *** Dominykas Mikolaitis wins 5075000
+  *** WIN *** Dominykas Mikolaitis wins 3425000
+
+Triton Hand #32: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 8
+  Seat 1: Leon Sturm       (4475000 chips) [Tc 4h]
+  Seat 2: Danny Tang       (5375000 chips) [4s 3s]
+  Seat 3: Cong Pham        (4600000 chips) [8d 2s]
+  Seat 4: Wang Ye          (7125000 chips) [7h 3h]
+  Seat 7: Patrik Antonius  (3275000 chips) [9c 7d]
+  Seat 8: Klemens Roiter   (6400000 chips) [Ad Ah]
+  Seat 9: Dominykas Mikolaitis (8500000 chips) [5c 4c]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 150000
+    Dominykas Mikolaitis: posts SB 75000
+    Leon Sturm: posts BB 150000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Patrik Antonius: folds
+    Klemens Roiter: raises to 300000
+    Dominykas Mikolaitis: calls 225000
+    Leon Sturm: folds
+  *** FLOP *** [3c Qh 9h]
+    Dominykas Mikolaitis: checks
+    Klemens Roiter: checks
+  *** TURN *** [3c Qh 9h Qd]
+    Dominykas Mikolaitis: checks
+    Klemens Roiter: bets 450000
+    Dominykas Mikolaitis: folds
+  *** WIN *** Klemens Roiter wins 1350000
+
+Triton Hand #33: NLHE (75000/150000) ante 150000 - 9-max - dealer seat 9
+  Seat 1: Leon Sturm       (4175000 chips) [Kc 7h]
+  Seat 2: Danny Tang       (5375000 chips) [As 5s]
+  Seat 3: Cong Pham        (4600000 chips) [Qs 4h]
+  Seat 4: Wang Ye          (7125000 chips) [Qd 7c]
+  Seat 7: Patrik Antonius  (3275000 chips) [Js 5c]
+  Seat 8: Klemens Roiter   (7000000 chips) [Jd 2d]
+  Seat 9: Dominykas Mikolaitis (8200000 chips) [Ad 8s]
+  *** PREFLOP ***
+    Danny Tang: posts ante 150000
+    Leon Sturm: posts SB 75000
+    Danny Tang: posts BB 150000
+    Cong Pham: folds
+    Wang Ye: folds
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: raises to 300000
+    Leon Sturm: folds
+    Danny Tang: calls 150000
+  *** FLOP *** [Ts 6d Jc]
+    Danny Tang: checks
+    Dominykas Mikolaitis: bets 225000
+    Danny Tang: folds
+  *** WIN *** Dominykas Mikolaitis wins 1050000
+
+Triton Hand #34: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 1
+  Seat 1: Leon Sturm       (4100000 chips) [3s 2c]
+  Seat 2: Danny Tang       (4925000 chips) [Kh Qd]
+  Seat 3: Cong Pham        (4600000 chips) [9d 5d]
+  Seat 4: Wang Ye          (7125000 chips) [Ad Jh]
+  Seat 7: Patrik Antonius  (3275000 chips) [Qc 4s]
+  Seat 8: Klemens Roiter   (7000000 chips) [Kd 5c]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [6h 4d]
+  *** PREFLOP ***
+    Cong Pham: posts ante 200000
+    Danny Tang: posts SB 100000
+    Cong Pham: posts BB 200000
+    Wang Ye: raises to 400000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: raises to 1350000
+    Cong Pham: folds
+    Wang Ye: calls 1050000
+  *** FLOP *** [6c Th 2d]
+    Danny Tang: bets 850000
+    Wang Ye: calls 850000
+  *** TURN *** [6c Th 2d As]
+    Danny Tang: bets 1300000
+    Wang Ye: calls 1300000
+  *** RIVER *** [6c Th 2d As 8s]
+    Danny Tang: checks
+    Wang Ye: all-in 3525000
+    Danny Tang: folds
+  *** WIN *** Wang Ye wins 11125000
+
+Triton Hand #35: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 2
+  Seat 1: Leon Sturm       (4100000 chips) [Td 6c]
+  Seat 2: Danny Tang       (1325000 chips) [Kh 7c]
+  Seat 3: Cong Pham        (4200000 chips) [Qd 3s]
+  Seat 4: Wang Ye          (11125000 chips) [Ah Tc]
+  Seat 7: Patrik Antonius  (3275000 chips) [Ts 7h]
+  Seat 8: Klemens Roiter   (7000000 chips) [Kc 7d]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [9s 3d]
+  *** PREFLOP ***
+    Wang Ye: posts ante 200000
+    Cong Pham: posts SB 100000
+    Wang Ye: posts BB 200000
+    Patrik Antonius: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+  *** WIN *** Wang Ye wins 500000
+
+Triton Hand #36: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 3
+  Seat 1: Leon Sturm       (4100000 chips) [Kh 6s]
+  Seat 2: Danny Tang       (1325000 chips) [Qc Ts]
+  Seat 3: Cong Pham        (4100000 chips) [4c 2d]
+  Seat 4: Wang Ye          (11225000 chips) [Tc 3d]
+  Seat 7: Patrik Antonius  (3275000 chips) [Ac 8c]
+  Seat 8: Klemens Roiter   (7000000 chips) [9c 9h]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [Qs Td]
+  *** PREFLOP ***
+    Patrik Antonius: posts ante 200000
+    Wang Ye: posts SB 100000
+    Patrik Antonius: posts BB 200000
+    Klemens Roiter: raises to 400000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Patrik Antonius: calls 200000
+  *** FLOP *** [Js 7d 9s]
+    Patrik Antonius: checks
+    Klemens Roiter: bets 400000
+    Patrik Antonius: folds
+  *** WIN *** Klemens Roiter wins 1500000
+
+Triton Hand #37: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 4
+  Seat 1: Leon Sturm       (4100000 chips) [6s 5c]
+  Seat 2: Danny Tang       (1325000 chips) [8c 4d]
+  Seat 3: Cong Pham        (4100000 chips) [Tc 4s]
+  Seat 4: Wang Ye          (11125000 chips) [Qs 6h]
+  Seat 7: Patrik Antonius  (2675000 chips) [7c 2h]
+  Seat 8: Klemens Roiter   (7700000 chips) [Td 9d]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [9h 3d]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 200000
+    Patrik Antonius: posts SB 100000
+    Klemens Roiter: posts BB 200000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 400000
+    Patrik Antonius: folds
+    Klemens Roiter: calls 200000
+  *** FLOP *** [6d Jh 5d]
+    Klemens Roiter: checks
+    Wang Ye: bets 400000
+    Klemens Roiter: calls 400000
+  *** TURN *** [6d Jh 5d 3c]
+    Klemens Roiter: checks
+    Wang Ye: checks
+  *** RIVER *** [6d Jh 5d 3c 6c]
+    Klemens Roiter: bets 1300000
+    Wang Ye: raises to 3100000
+    Klemens Roiter: folds
+  *** WIN *** Wang Ye wins 6300000
+
+Triton Hand #38: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 7
+  Seat 1: Leon Sturm       (4100000 chips) [3d 2h]
+  Seat 2: Danny Tang       (1325000 chips) [Kd 6h]
+  Seat 3: Cong Pham        (4100000 chips) [Ad 3s]
+  Seat 4: Wang Ye          (13525000 chips) [8d 8h]
+  Seat 7: Patrik Antonius  (2575000 chips) [Ks Js]
+  Seat 8: Klemens Roiter   (5400000 chips) [9c 3h]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [Kh 2d]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 200000
+    Klemens Roiter: posts SB 100000
+    Dominykas Mikolaitis: posts BB 200000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 400000
+    Patrik Antonius: all-in 2575000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Wang Ye: calls 2175000
+  *** FLOP *** [Qd Qs 5c]
+  *** TURN *** [Qd Qs 5c 5h]
+  *** RIVER *** [Qd Qs 5c 5h 7h]
+  *** WIN *** Wang Ye wins 5650000
+
+Triton Hand #39: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (4100000 chips) [As Kc]
+  Seat 3: Danny Tang       (1325000 chips) [8s 4d]
+  Seat 5: Cong Pham        (4100000 chips) [Ah 8d]
+  Seat 7: Wang Ye          (16600000 chips) [Ac Th]
+  Seat 8: Klemens Roiter   (5300000 chips) [Ad Td]
+  Seat 9: Dominykas Mikolaitis (8325000 chips) [Kh 7s]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 200000
+    Dominykas Mikolaitis: posts SB 100000
+    Leon Sturm: posts BB 200000
+    Danny Tang: folds
+    Cong Pham: raises to 450000
+    Wang Ye: raises to 1100000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: all-in 3700000
+    Cong Pham: folds
+    Wang Ye: folds
+  *** WIN *** Leon Sturm wins 5750000
+
+Triton Hand #40: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 9
+  Seat 2: Leon Sturm       (5750000 chips) [Ah Qs]
+  Seat 3: Danny Tang       (1325000 chips) [Ac Kc]
+  Seat 5: Cong Pham        (3650000 chips) [6s 3d]
+  Seat 7: Wang Ye          (15500000 chips) [8d 5c]
+  Seat 8: Klemens Roiter   (5300000 chips) [9s 4h]
+  Seat 9: Dominykas Mikolaitis (8225000 chips) [8s 6h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 200000
+    Leon Sturm: posts SB 100000
+    Danny Tang: posts BB 200000
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 2000000
+    Danny Tang: all-in 925000
+  *** FLOP *** [4c Ts 5h]
+  *** TURN *** [4c Ts 5h 8h]
+  *** RIVER *** [4c Ts 5h 8h 7d]
+  *** WIN *** Leon Sturm wins 975000
+  *** WIN *** Danny Tang wins 2450000
+
+Triton Hand #41: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (4625000 chips) [6d 4h]
+  Seat 3: Danny Tang       (2450000 chips) [9c 5s]
+  Seat 5: Cong Pham        (3650000 chips) [Qc 8s]
+  Seat 7: Wang Ye          (15500000 chips) [9h 4c]
+  Seat 8: Klemens Roiter   (5300000 chips) [7c 3s]
+  Seat 9: Dominykas Mikolaitis (8225000 chips) [As 7h]
+  *** PREFLOP ***
+    Cong Pham: posts ante 200000
+    Danny Tang: posts SB 100000
+    Cong Pham: posts BB 200000
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: raises to 400000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+  *** WIN *** Dominykas Mikolaitis wins 900000
+
+Triton Hand #42: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (4625000 chips) [Jd 5s]
+  Seat 3: Danny Tang       (2350000 chips) [7s 6s]
+  Seat 5: Cong Pham        (3250000 chips) [9h 7h]
+  Seat 7: Wang Ye          (15500000 chips) [Kh 4s]
+  Seat 8: Klemens Roiter   (5300000 chips) [Kc 4d]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [Jh 7c]
+  *** PREFLOP ***
+    Wang Ye: posts ante 200000
+    Cong Pham: posts SB 100000
+    Wang Ye: posts BB 200000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: calls 100000
+    Wang Ye: checks
+  *** FLOP *** [Qd Kd 8d]
+    Cong Pham: bets 200000
+    Wang Ye: calls 200000
+  *** TURN *** [Qd Kd 8d 6h]
+    Cong Pham: checks
+    Wang Ye: checks
+  *** RIVER *** [Qd Kd 8d 6h 3s]
+    Cong Pham: checks
+    Wang Ye: bets 1000000
+    Cong Pham: folds
+  *** WIN *** Wang Ye wins 2000000
+
+Triton Hand #43: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 5
+  Seat 2: Leon Sturm       (4625000 chips) [Th 9d]
+  Seat 3: Danny Tang       (2350000 chips) [9s 7h]
+  Seat 5: Cong Pham        (2850000 chips) [Kh Td]
+  Seat 7: Wang Ye          (15900000 chips) [3d 2c]
+  Seat 8: Klemens Roiter   (5300000 chips) [8h 7c]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [8d 6s]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 200000
+    Wang Ye: posts SB 100000
+    Klemens Roiter: posts BB 200000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+  *** WIN *** Wang Ye wins 1100000
+
+Triton Hand #44: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (4625000 chips) [Jd 2d]
+  Seat 3: Danny Tang       (2350000 chips) [Kd 3h]
+  Seat 5: Cong Pham        (2850000 chips) [Ah 4s]
+  Seat 7: Wang Ye          (16300000 chips) [9c 5h]
+  Seat 8: Klemens Roiter   (4900000 chips) [Kh Js]
+  Seat 9: Dominykas Mikolaitis (8725000 chips) [9h 8s]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 200000
+    Klemens Roiter: posts SB 100000
+    Dominykas Mikolaitis: posts BB 200000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: calls 100000
+    Dominykas Mikolaitis: checks
+  *** FLOP *** [3s Ts Td]
+    Klemens Roiter: checks
+    Dominykas Mikolaitis: bets 250000
+    Klemens Roiter: calls 250000
+  *** TURN *** [3s Ts Td Ac]
+    Klemens Roiter: checks
+    Dominykas Mikolaitis: checks
+  *** RIVER *** [3s Ts Td Ac 5c]
+    Klemens Roiter: checks
+    Dominykas Mikolaitis: checks
+  *** WIN *** Klemens Roiter wins 1100000
+
+Triton Hand #45: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (4625000 chips) [8c 2s]
+  Seat 3: Danny Tang       (2350000 chips) [Qh 8d]
+  Seat 5: Cong Pham        (2850000 chips) [8h 6d]
+  Seat 7: Wang Ye          (16300000 chips) [Tc 3c]
+  Seat 8: Klemens Roiter   (5550000 chips) [7d 7s]
+  Seat 9: Dominykas Mikolaitis (8075000 chips) [4c 4s]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 200000
+    Dominykas Mikolaitis: posts SB 100000
+    Leon Sturm: posts BB 200000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: raises to 400000
+    Dominykas Mikolaitis: calls 300000
+    Leon Sturm: folds
+  *** FLOP *** [2h Jc 3s]
+    Dominykas Mikolaitis: checks
+    Klemens Roiter: checks
+  *** TURN *** [2h Jc 3s 8s]
+    Dominykas Mikolaitis: checks
+    Klemens Roiter: checks
+  *** RIVER *** [2h Jc 3s 8s Ad]
+    Dominykas Mikolaitis: checks
+    Klemens Roiter: checks
+  *** WIN *** Klemens Roiter wins 1200000
+
+Triton Hand #46: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 9
+  Seat 2: Leon Sturm       (4225000 chips) [7d 2h]
+  Seat 3: Danny Tang       (2350000 chips) [Qd 3h]
+  Seat 5: Cong Pham        (2850000 chips) [9c 7h]
+  Seat 7: Wang Ye          (16300000 chips) [9s 5d]
+  Seat 8: Klemens Roiter   (6350000 chips) [As Kd]
+  Seat 9: Dominykas Mikolaitis (7675000 chips) [6s 5c]
+  *** PREFLOP ***
+    Danny Tang: posts ante 200000
+    Leon Sturm: posts SB 100000
+    Danny Tang: posts BB 200000
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: raises to 400000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 900000
+
+Triton Hand #47: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (4125000 chips) [8s 6h]
+  Seat 3: Danny Tang       (1950000 chips) [Ac 9h]
+  Seat 5: Cong Pham        (2850000 chips) [5h 4h]
+  Seat 7: Wang Ye          (16300000 chips) [Ad 2s]
+  Seat 8: Klemens Roiter   (6850000 chips) [Kc 7s]
+  Seat 9: Dominykas Mikolaitis (7675000 chips) [Qd 3s]
+  *** PREFLOP ***
+    Cong Pham: posts ante 200000
+    Danny Tang: posts SB 100000
+    Cong Pham: posts BB 200000
+    Wang Ye: raises to 400000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: calls 200000
+  *** FLOP *** [3c 7c 6c]
+    Cong Pham: checks
+    Wang Ye: bets 250000
+    Cong Pham: calls 250000
+  *** TURN *** [3c 7c 6c Tc]
+    Cong Pham: checks
+    Wang Ye: bets 450000
+    Cong Pham: calls 450000
+  *** RIVER *** [3c 7c 6c Tc 3d]
+    Cong Pham: checks
+    Wang Ye: bets 3000000
+    Cong Pham: all-in 1550000
+  *** WIN *** Wang Ye wins 1450000
+  *** WIN *** Cong Pham wins 5600000
+
+Triton Hand #48: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (4125000 chips) [Js ]
+  Seat 3: Danny Tang       (1850000 chips) [8s 7s]
+  Seat 5: Cong Pham        (5600000 chips) [Qs 5d]
+  Seat 7: Wang Ye          (13650000 chips) [Jc 6h]
+  Seat 8: Klemens Roiter   (6850000 chips) [4s 3d]
+  Seat 9: Dominykas Mikolaitis (7675000 chips) [Kc 3c]
+  *** PREFLOP ***
+    Wang Ye: posts ante 200000
+    Cong Pham: posts SB 100000
+    Wang Ye: posts BB 200000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: raises to 1750000
+    Cong Pham: folds
+    Wang Ye: folds
+  *** WIN *** Danny Tang wins 2250000
+
+Triton Hand #49: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 5
+  Seat 2: Leon Sturm       (4125000 chips) [Qc 9d]
+  Seat 3: Danny Tang       (2350000 chips) [Ad Jd]
+  Seat 5: Cong Pham        (5500000 chips) [5h 3s]
+  Seat 7: Wang Ye          (13250000 chips) [Kh Js]
+  Seat 8: Klemens Roiter   (6850000 chips) [Qh Th]
+  Seat 9: Dominykas Mikolaitis (7675000 chips) [4s 3h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 200000
+    Wang Ye: posts SB 100000
+    Klemens Roiter: posts BB 200000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: raises to 2100000
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: calls 1900000
+  *** FLOP *** [9c 4c Kd]
+    Klemens Roiter: bets 500000
+    Danny Tang: all-in 250000
+  *** TURN *** [9c 4c Kd 5s]
+  *** RIVER *** [9c 4c Kd 5s 6d]
+  *** WIN *** Klemens Roiter wins 250000
+  *** WIN *** Danny Tang wins 5000000
+
+Triton Hand #50: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (4125000 chips) [Ad Qd]
+  Seat 3: Danny Tang       (5000000 chips) [Jh 6c]
+  Seat 5: Cong Pham        (5500000 chips) [9h 7h]
+  Seat 7: Wang Ye          (13150000 chips) [Kc 7s]
+  Seat 8: Klemens Roiter   (4300000 chips) [4h 3c]
+  Seat 9: Dominykas Mikolaitis (7675000 chips) [7c 6s]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 200000
+    Klemens Roiter: posts SB 100000
+    Dominykas Mikolaitis: posts BB 200000
+    Leon Sturm: raises to 400000
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: calls 200000
+  *** FLOP *** [6h Td 8c]
+    Dominykas Mikolaitis: bets 300000
+    Leon Sturm: calls 300000
+  *** TURN *** [6h Td 8c Kh]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: bets 625000
+    Dominykas Mikolaitis: calls 625000
+  *** RIVER *** [6h Td 8c Kh Qs]
+    Dominykas Mikolaitis: checks
+    Leon Sturm: checks
+  *** WIN *** Leon Sturm wins 2950000
+
+Triton Hand #51: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (5750000 chips) [9d 4h]
+  Seat 3: Danny Tang       (5000000 chips) [Ks 3h]
+  Seat 5: Cong Pham        (5500000 chips) [Ac Qc]
+  Seat 7: Wang Ye          (13150000 chips) [Td 4s]
+  Seat 8: Klemens Roiter   (4200000 chips) [6h 2d]
+  Seat 9: Dominykas Mikolaitis (6150000 chips) [Ts 2c]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 200000
+    Dominykas Mikolaitis: posts SB 100000
+    Leon Sturm: posts BB 200000
+    Danny Tang: folds
+    Cong Pham: raises to 450000
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+  *** WIN *** Cong Pham wins 950000
+
+Triton Hand #52: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 9
+  Seat 2: Leon Sturm       (5350000 chips) [Kd 6d]
+  Seat 3: Danny Tang       (5000000 chips) [Th 3d]
+  Seat 5: Cong Pham        (6000000 chips) [Jd 7c]
+  Seat 7: Wang Ye          (13150000 chips) [Qs 6s]
+  Seat 8: Klemens Roiter   (4200000 chips) [As 7d]
+  Seat 9: Dominykas Mikolaitis (6050000 chips) [Js 8c]
+  *** PREFLOP ***
+    Danny Tang: posts ante 200000
+    Leon Sturm: posts SB 100000
+    Danny Tang: posts BB 200000
+    Cong Pham: folds
+    Wang Ye: raises to 400000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 1200000
+    Danny Tang: folds
+    Wang Ye: folds
+  *** WIN *** Leon Sturm wins 2100000
+
+Triton Hand #53: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (6150000 chips) [9h 2s]
+  Seat 3: Danny Tang       (4600000 chips) [Ac 5c]
+  Seat 5: Cong Pham        (6000000 chips) [Td 4c]
+  Seat 7: Wang Ye          (12750000 chips) [Ad 8d]
+  Seat 8: Klemens Roiter   (4200000 chips) [8c 7c]
+  Seat 9: Dominykas Mikolaitis (6050000 chips) [Kh 3s]
+  *** PREFLOP ***
+    Cong Pham: posts ante 200000
+    Danny Tang: posts SB 100000
+    Cong Pham: posts BB 200000
+    Wang Ye: raises to 400000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+  *** WIN *** Wang Ye wins 900000
+
+Triton Hand #54: NLHE (100000/200000) ante 200000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (6150000 chips) [6d 2c]
+  Seat 3: Danny Tang       (4500000 chips) [4s 2d]
+  Seat 5: Cong Pham        (5600000 chips) [Ah 5s]
+  Seat 7: Wang Ye          (13250000 chips) [Tc 6h]
+  Seat 8: Klemens Roiter   (4200000 chips) [As 5h]
+  Seat 9: Dominykas Mikolaitis (6050000 chips) [6s 4c]
+  *** PREFLOP ***
+    Wang Ye: posts ante 200000
+    Cong Pham: posts SB 100000
+    Wang Ye: posts BB 200000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: calls 100000
+    Wang Ye: checks
+  *** FLOP *** [Ac Ks 7h]
+    Cong Pham: bets 200000
+    Wang Ye: folds
+  *** WIN *** Cong Pham wins 800000
+
+Triton Hand #55: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 5
+  Seat 2: Leon Sturm       (6150000 chips) [Kh Qd]
+  Seat 3: Danny Tang       (4500000 chips) [Qh Jh]
+  Seat 5: Cong Pham        (6000000 chips) [8h 3s]
+  Seat 7: Wang Ye          (12850000 chips) [Qc 4s]
+  Seat 8: Klemens Roiter   (4200000 chips) [4c 2d]
+  Seat 9: Dominykas Mikolaitis (6050000 chips) [Th 7h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 250000
+    Wang Ye: posts SB 125000
+    Klemens Roiter: posts BB 250000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: raises to 500000
+    Danny Tang: raises to 4150000
+    Cong Pham: folds
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Leon Sturm: folds
+  *** WIN *** Danny Tang wins 5275000
+
+Triton Hand #56: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (5650000 chips) [As 4d]
+  Seat 3: Danny Tang       (5625000 chips) [6h 3c]
+  Seat 5: Cong Pham        (6000000 chips) [7h 5d]
+  Seat 7: Wang Ye          (12725000 chips) [Kd 8c]
+  Seat 8: Klemens Roiter   (3700000 chips) [Kh Qh]
+  Seat 9: Dominykas Mikolaitis (6050000 chips) [8h 4s]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 250000
+    Klemens Roiter: posts SB 125000
+    Dominykas Mikolaitis: posts BB 250000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Cong Pham: folds
+    Wang Ye: raises to 500000
+    Klemens Roiter: raises to 3375000
+    Dominykas Mikolaitis: folds
+    Wang Ye: folds
+  *** WIN *** Klemens Roiter wins 4500000
+
+Triton Hand #57: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (5650000 chips) [7s 2c]
+  Seat 3: Danny Tang       (5625000 chips) [9d 6d]
+  Seat 5: Cong Pham        (6000000 chips) [Ts Td]
+  Seat 7: Wang Ye          (12225000 chips) [5c 4s]
+  Seat 8: Klemens Roiter   (4700000 chips) [Kd Kh]
+  Seat 9: Dominykas Mikolaitis (5550000 chips) [Qs 3h]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 250000
+    Dominykas Mikolaitis: posts SB 125000
+    Leon Sturm: posts BB 250000
+    Danny Tang: folds
+    Cong Pham: raises to 550000
+    Wang Ye: folds
+    Klemens Roiter: raises to 1250000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Cong Pham: calls 700000
+  *** FLOP *** [Ks Th 6c]
+    Cong Pham: checks
+    Klemens Roiter: bets 650000
+    Cong Pham: calls 650000
+  *** TURN *** [Ks Th 6c 9c]
+    Cong Pham: checks
+    Klemens Roiter: all-in 2800000
+    Cong Pham: calls 2800000
+  *** RIVER *** [Ks Th 6c 9c Kc]
+  *** WIN *** Klemens Roiter wins 10025000
+
+Triton Hand #58: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 9
+  Seat 2: Leon Sturm       (5150000 chips) [9d 5c]
+  Seat 3: Danny Tang       (5625000 chips) [8d 7c]
+  Seat 5: Cong Pham        (1300000 chips) [9h 7h]
+  Seat 7: Wang Ye          (12225000 chips) [Ts 2d]
+  Seat 8: Klemens Roiter   (10025000 chips) [6s 6h]
+  Seat 9: Dominykas Mikolaitis (5425000 chips) [8s 6d]
+  *** PREFLOP ***
+    Danny Tang: posts ante 250000
+    Leon Sturm: posts SB 125000
+    Danny Tang: posts BB 250000
+    Cong Pham: all-in 1300000
+    Wang Ye: folds
+    Klemens Roiter: calls 1300000
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** FLOP *** [5d 8h 3d]
+  *** TURN *** [5d 8h 3d 3h]
+  *** RIVER *** [5d 8h 3d 3h 4d]
+  *** WIN *** Klemens Roiter wins 3225000
+
+Triton Hand #59: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (5025000 chips) [Qs 2s]
+  Seat 3: Danny Tang       (5125000 chips) [9h 2c]
+  Seat 7: Wang Ye          (12225000 chips) [Kc 5c]
+  Seat 8: Klemens Roiter   (11950000 chips) [Qc 5h]
+  Seat 9: Dominykas Mikolaitis (5425000 chips) [Jh 2d]
+  *** PREFLOP ***
+    Wang Ye: posts ante 250000
+    Danny Tang: posts SB 125000
+    Wang Ye: posts BB 250000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Wang Ye wins 625000
+
+Triton Hand #60: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (5025000 chips) [Ad Td]
+  Seat 3: Danny Tang       (5000000 chips) [2s 2h]
+  Seat 7: Wang Ye          (12350000 chips) [7h 6c]
+  Seat 8: Klemens Roiter   (11950000 chips) [8d 4d]
+  Seat 9: Dominykas Mikolaitis (5425000 chips) [Qs Tc]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 250000
+    Wang Ye: posts SB 125000
+    Klemens Roiter: posts BB 250000
+    Dominykas Mikolaitis: raises to 500000
+    Leon Sturm: raises to 1125000
+    Danny Tang: folds
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+  *** WIN *** Leon Sturm wins 2250000
+
+Triton Hand #61: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (6150000 chips) [Jh 4s]
+  Seat 3: Danny Tang       (5000000 chips) [Td 8d]
+  Seat 7: Wang Ye          (12225000 chips) [Ah Qh]
+  Seat 8: Klemens Roiter   (11450000 chips) [Ts 7h]
+  Seat 9: Dominykas Mikolaitis (4925000 chips) [6s 4c]
+  *** PREFLOP ***
+    Dominykas Mikolaitis: posts ante 250000
+    Klemens Roiter: posts SB 125000
+    Dominykas Mikolaitis: posts BB 250000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: raises to 500000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+  *** WIN *** Wang Ye wins 1125000
+
+Triton Hand #62: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (6150000 chips) [7h 6d]
+  Seat 3: Danny Tang       (5000000 chips) [9h 8h]
+  Seat 7: Wang Ye          (12850000 chips) [8c 6c]
+  Seat 8: Klemens Roiter   (11325000 chips) [Ks 4d]
+  Seat 9: Dominykas Mikolaitis (4425000 chips) [Ts 7c]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 250000
+    Dominykas Mikolaitis: posts SB 125000
+    Leon Sturm: posts BB 250000
+    Danny Tang: folds
+    Wang Ye: raises to 500000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: calls 250000
+  *** FLOP *** [2s 3c 4h]
+    Leon Sturm: checks
+    Wang Ye: bets 450000
+    Leon Sturm: calls 450000
+  *** TURN *** [2s 3c 4h Jh]
+    Leon Sturm: checks
+    Wang Ye: checks
+  *** RIVER *** [2s 3c 4h Jh Td]
+    Leon Sturm: bets 575000
+    Wang Ye: folds
+  *** WIN *** Leon Sturm wins 2850000
+
+Triton Hand #63: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 9
+  Seat 2: Leon Sturm       (7225000 chips) [Tc 3s]
+  Seat 3: Danny Tang       (5000000 chips) [As 7h]
+  Seat 7: Wang Ye          (11900000 chips) [Ks Jh]
+  Seat 8: Klemens Roiter   (11325000 chips) [Jd 6s]
+  Seat 9: Dominykas Mikolaitis (4300000 chips) [8c 4s]
+  *** PREFLOP ***
+    Danny Tang: posts ante 250000
+    Leon Sturm: posts SB 125000
+    Danny Tang: posts BB 250000
+    Wang Ye: raises to 500000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: folds
+    Leon Sturm: folds
+    Danny Tang: calls 250000
+  *** FLOP *** [5d 2s 2d]
+    Danny Tang: checks
+    Wang Ye: bets 425000
+    Danny Tang: calls 425000
+  *** TURN *** [5d 2s 2d 8d]
+    Danny Tang: checks
+    Wang Ye: checks
+  *** RIVER *** [5d 2s 2d 8d 8s]
+    Danny Tang: checks
+    Wang Ye: checks
+  *** WIN *** Danny Tang wins 2225000
+
+Triton Hand #64: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (7100000 chips) [9d 2c]
+  Seat 3: Danny Tang       (6050000 chips) [6h 4c]
+  Seat 7: Wang Ye          (10975000 chips) [Qs 9c]
+  Seat 8: Klemens Roiter   (11325000 chips) [Th 5d]
+  Seat 9: Dominykas Mikolaitis (4300000 chips) [8s 8c]
+  *** PREFLOP ***
+    Wang Ye: posts ante 250000
+    Danny Tang: posts SB 125000
+    Wang Ye: posts BB 250000
+    Klemens Roiter: folds
+    Dominykas Mikolaitis: raises to 500000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: calls 250000
+  *** FLOP *** [Ts 9s Qc]
+    Wang Ye: checks
+    Dominykas Mikolaitis: bets 400000
+    Wang Ye: calls 400000
+  *** TURN *** [Ts 9s Qc As]
+    Wang Ye: checks
+    Dominykas Mikolaitis: bets 750000
+    Wang Ye: calls 750000
+  *** RIVER *** [Ts 9s Qc As 9h]
+    Wang Ye: checks
+    Dominykas Mikolaitis: bets 2400000
+    Wang Ye: all-in 9075000
+    Dominykas Mikolaitis: folds
+  *** WIN *** Wang Ye wins 15150000
+
+Triton Hand #65: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (7100000 chips) [Th 2h]
+  Seat 3: Danny Tang       (5925000 chips) [8s 2c]
+  Seat 7: Wang Ye          (15150000 chips) [Ad 4d]
+  Seat 8: Klemens Roiter   (11325000 chips) [Td 2s]
+  Seat 9: Dominykas Mikolaitis (250000 chips) [Ah 8h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 250000
+    Wang Ye: posts SB 125000
+    Klemens Roiter: posts BB 250000
+    Dominykas Mikolaitis: all-in 250000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: raises to 725000
+    Klemens Roiter: folds
+  *** FLOP *** [7h 7s Jc]
+  *** TURN *** [7h 7s Jc 4c]
+  *** RIVER *** [7h 7s Jc 4c Qd]
+  *** WIN *** Wang Ye wins 600000
+  *** WIN *** Wang Ye wins 1000000
+
+Triton Hand #66: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (7100000 chips) [5d 2s]
+  Seat 3: Danny Tang       (5925000 chips) [As 5s]
+  Seat 7: Wang Ye          (15900000 chips) [6d 2c]
+  Seat 8: Klemens Roiter   (10825000 chips) [Kh 4h]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 250000
+    Klemens Roiter: posts SB 125000
+    Leon Sturm: posts BB 250000
+    Danny Tang: raises to 500000
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Leon Sturm: folds
+  *** WIN *** Danny Tang wins 1125000
+
+Triton Hand #67: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (6600000 chips) [Ts 9h]
+  Seat 3: Danny Tang       (6550000 chips) [Ah 2h]
+  Seat 7: Wang Ye          (15900000 chips) [Jh 8c]
+  Seat 8: Klemens Roiter   (10700000 chips) [Kd 2s]
+  *** PREFLOP ***
+    Danny Tang: posts ante 250000
+    Leon Sturm: posts SB 125000
+    Danny Tang: posts BB 250000
+    Wang Ye: raises to 500000
+    Klemens Roiter: folds
+    Leon Sturm: folds
+    Danny Tang: calls 250000
+  *** FLOP *** [9s 2c Qc]
+    Danny Tang: checks
+    Wang Ye: bets 400000
+    Danny Tang: calls 400000
+  *** TURN *** [9s 2c Qc Jc]
+    Danny Tang: checks
+    Wang Ye: checks
+  *** RIVER *** [9s 2c Qc Jc 8d]
+    Danny Tang: bets 875000
+    Wang Ye: calls 875000
+  *** WIN *** Wang Ye wins 3925000
+
+Triton Hand #68: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (6475000 chips) [7c 3d]
+  Seat 3: Danny Tang       (4525000 chips) [5h 2c]
+  Seat 7: Wang Ye          (18050000 chips) [9d 8d]
+  Seat 8: Klemens Roiter   (10700000 chips) [6s 2h]
+  *** PREFLOP ***
+    Wang Ye: posts ante 250000
+    Danny Tang: posts SB 125000
+    Wang Ye: posts BB 250000
+    Klemens Roiter: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Wang Ye wins 625000
+
+Triton Hand #69: NLHE (125000/250000) ante 250000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (6475000 chips) [Kh 4h]
+  Seat 3: Danny Tang       (4400000 chips) [8h 7h]
+  Seat 7: Wang Ye          (18175000 chips) [Jc 9h]
+  Seat 8: Klemens Roiter   (10700000 chips) [Ts 3s]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 250000
+    Wang Ye: posts SB 125000
+    Klemens Roiter: posts BB 250000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: calls 125000
+    Klemens Roiter: checks
+  *** FLOP *** [5s 3h 2s]
+    Wang Ye: checks
+    Klemens Roiter: bets 250000
+    Wang Ye: folds
+  *** WIN *** Klemens Roiter wins 1000000
+
+Triton Hand #70: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (6475000 chips) [3s 2s]
+  Seat 3: Danny Tang       (4400000 chips) [Jh 9s]
+  Seat 7: Wang Ye          (17925000 chips) [9c 7h]
+  Seat 8: Klemens Roiter   (10950000 chips) [Kh 9d]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 300000
+    Klemens Roiter: posts SB 150000
+    Leon Sturm: posts BB 300000
+    Danny Tang: folds
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+    Leon Sturm: calls 300000
+  *** FLOP *** [7d 8d Tc]
+    Leon Sturm: checks
+    Wang Ye: bets 400000
+    Leon Sturm: folds
+  *** WIN *** Wang Ye wins 2050000
+
+Triton Hand #71: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (5575000 chips) [Qd 2s]
+  Seat 3: Danny Tang       (4400000 chips) [6h 2d]
+  Seat 7: Wang Ye          (18975000 chips) [Kc 2h]
+  Seat 8: Klemens Roiter   (10800000 chips) [Jh 5h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 300000
+    Leon Sturm: posts SB 150000
+    Danny Tang: posts BB 300000
+    Wang Ye: folds
+    Klemens Roiter: all-in 10800000
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 11550000
+
+Triton Hand #72: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (5425000 chips) [Qc 9s]
+  Seat 3: Danny Tang       (3800000 chips) [6c 5h]
+  Seat 7: Wang Ye          (18975000 chips) [9c 4s]
+  Seat 8: Klemens Roiter   (11550000 chips) [Td 4h]
+  *** PREFLOP ***
+    Wang Ye: posts ante 300000
+    Danny Tang: posts SB 150000
+    Wang Ye: posts BB 300000
+    Klemens Roiter: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Wang Ye wins 750000
+
+Triton Hand #73: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (5425000 chips) [Kd Qh]
+  Seat 3: Danny Tang       (3650000 chips) [As 7d]
+  Seat 7: Wang Ye          (19125000 chips) [Ts 6d]
+  Seat 8: Klemens Roiter   (11550000 chips) [Ah 4h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 300000
+    Wang Ye: posts SB 150000
+    Klemens Roiter: posts BB 300000
+    Leon Sturm: raises to 3000000
+    Danny Tang: folds
+    Wang Ye: folds
+    Klemens Roiter: folds
+  *** WIN *** Leon Sturm wins 3750000
+
+Triton Hand #74: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (6175000 chips) [8d 2h]
+  Seat 3: Danny Tang       (3650000 chips) [7s 5s]
+  Seat 7: Wang Ye          (18975000 chips) [Qs 7h]
+  Seat 8: Klemens Roiter   (10950000 chips) [4c 3h]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 300000
+    Klemens Roiter: posts SB 150000
+    Leon Sturm: posts BB 300000
+    Danny Tang: folds
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+    Leon Sturm: folds
+  *** WIN *** Wang Ye wins 1350000
+
+Triton Hand #75: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (5575000 chips) [Js Th]
+  Seat 3: Danny Tang       (3650000 chips) [Qc Jc]
+  Seat 7: Wang Ye          (19725000 chips) [Jh 6c]
+  Seat 8: Klemens Roiter   (10800000 chips) [8d 4h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 300000
+    Leon Sturm: posts SB 150000
+    Danny Tang: posts BB 300000
+    Wang Ye: folds
+    Klemens Roiter: folds
+    Leon Sturm: raises to 3350000
+    Danny Tang: all-in 3050000
+  *** FLOP *** [4s Qs Kc]
+  *** TURN *** [4s Qs Kc Qh]
+  *** RIVER *** [4s Qs Kc Qh 5c]
+  *** WIN *** Leon Sturm wins 150000
+  *** WIN *** Danny Tang wins 7000000
+
+Triton Hand #76: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (2250000 chips) [Qs Qc]
+  Seat 3: Danny Tang       (6950000 chips) [Jh 7d]
+  Seat 7: Wang Ye          (19725000 chips) [Tc 9c]
+  Seat 8: Klemens Roiter   (10800000 chips) [7h 5s]
+  *** PREFLOP ***
+    Wang Ye: posts ante 300000
+    Danny Tang: posts SB 150000
+    Wang Ye: posts BB 300000
+    Klemens Roiter: folds
+    Leon Sturm: all-in 2250000
+    Danny Tang: folds
+    Wang Ye: calls 1950000
+  *** FLOP *** [Ks Ts 9d]
+  *** TURN *** [Ks Ts 9d 6s]
+  *** RIVER *** [Ks Ts 9d 6s 8s]
+  *** WIN *** Leon Sturm wins 4950000
+
+Triton Hand #77: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (4950000 chips) [7d 2h]
+  Seat 3: Danny Tang       (6800000 chips) [Tc 3c]
+  Seat 7: Wang Ye          (17175000 chips) [Kh 4c]
+  Seat 8: Klemens Roiter   (10800000 chips) [Qd 3s]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 300000
+    Wang Ye: posts SB 150000
+    Klemens Roiter: posts BB 300000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: calls 150000
+    Klemens Roiter: checks
+  *** FLOP *** [Th 7c Qh]
+    Wang Ye: bets 300000
+    Klemens Roiter: calls 300000
+  *** TURN *** [Th 7c Qh Js]
+    Wang Ye: bets 900000
+    Klemens Roiter: calls 900000
+  *** RIVER *** [Th 7c Qh Js Ks]
+    Wang Ye: checks
+    Klemens Roiter: checks
+  *** WIN *** Wang Ye wins 3300000
+
+Triton Hand #78: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (4950000 chips) [Kd 6c]
+  Seat 3: Danny Tang       (6800000 chips) [Th 6s]
+  Seat 7: Wang Ye          (18975000 chips) [Qd 7s]
+  Seat 8: Klemens Roiter   (9000000 chips) [Ah 2c]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 300000
+    Klemens Roiter: posts SB 150000
+    Leon Sturm: posts BB 300000
+    Danny Tang: folds
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+    Leon Sturm: all-in 4350000
+    Wang Ye: folds
+  *** WIN *** Leon Sturm wins 5700000
+
+Triton Hand #79: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (5700000 chips) [Kc 4h]
+  Seat 3: Danny Tang       (6800000 chips) [Th 5d]
+  Seat 7: Wang Ye          (18375000 chips) [As Ts]
+  Seat 8: Klemens Roiter   (8850000 chips) [Jh 8d]
+  *** PREFLOP ***
+    Danny Tang: posts ante 300000
+    Leon Sturm: posts SB 150000
+    Danny Tang: posts BB 300000
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+    Leon Sturm: folds
+    Danny Tang: folds
+  *** WIN *** Wang Ye wins 1350000
+
+Triton Hand #80: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (5550000 chips) [Jc 8h]
+  Seat 3: Danny Tang       (6200000 chips) [Kh Jh]
+  Seat 7: Wang Ye          (19125000 chips) [Ts 3c]
+  Seat 8: Klemens Roiter   (8850000 chips) [Kc 5c]
+  *** PREFLOP ***
+    Wang Ye: posts ante 300000
+    Danny Tang: posts SB 150000
+    Wang Ye: posts BB 300000
+    Klemens Roiter: folds
+    Leon Sturm: folds
+    Danny Tang: calls 150000
+    Wang Ye: checks
+  *** FLOP *** [Js Qc 3h]
+    Danny Tang: checks
+    Wang Ye: checks
+  *** TURN *** [Js Qc 3h 5h]
+    Danny Tang: checks
+    Wang Ye: checks
+  *** RIVER *** [Js Qc 3h 5h 9h]
+    Danny Tang: checks
+    Wang Ye: checks
+  *** WIN *** Danny Tang wins 900000
+
+Triton Hand #81: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (5550000 chips) [5s 2c]
+  Seat 3: Danny Tang       (6800000 chips) [Ks 5h]
+  Seat 7: Wang Ye          (18525000 chips) [Qh 4h]
+  Seat 8: Klemens Roiter   (8850000 chips) [Ah 4s]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 300000
+    Wang Ye: posts SB 150000
+    Klemens Roiter: posts BB 300000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: calls 150000
+    Klemens Roiter: checks
+  *** FLOP *** [Td 4d 8s]
+    Wang Ye: checks
+    Klemens Roiter: bets 400000
+    Wang Ye: calls 400000
+  *** TURN *** [Td 4d 8s As]
+    Wang Ye: checks
+    Klemens Roiter: bets 2100000
+    Wang Ye: folds
+  *** WIN *** Klemens Roiter wins 3800000
+
+Triton Hand #82: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (5550000 chips) [7h 5s]
+  Seat 3: Danny Tang       (6800000 chips) [4h 3d]
+  Seat 7: Wang Ye          (17825000 chips) [Th 8d]
+  Seat 8: Klemens Roiter   (9550000 chips) [Jd 2h]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 300000
+    Klemens Roiter: posts SB 150000
+    Leon Sturm: posts BB 300000
+    Danny Tang: folds
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+    Leon Sturm: calls 300000
+  *** FLOP *** [Ks 2s Jc]
+    Leon Sturm: checks
+    Wang Ye: bets 525000
+    Leon Sturm: folds
+  *** WIN *** Wang Ye wins 2175000
+
+Triton Hand #83: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 8
+  Seat 2: Leon Sturm       (4650000 chips) [Kd Ks]
+  Seat 3: Danny Tang       (6800000 chips) [4s 3c]
+  Seat 7: Wang Ye          (18875000 chips) [Kh 8h]
+  Seat 8: Klemens Roiter   (9400000 chips) [9s 8s]
+  *** PREFLOP ***
+    Danny Tang: posts ante 300000
+    Leon Sturm: posts SB 150000
+    Danny Tang: posts BB 300000
+    Wang Ye: raises to 600000
+    Klemens Roiter: folds
+    Leon Sturm: raises to 1250000
+    Danny Tang: folds
+    Wang Ye: all-in 18275000
+    Leon Sturm: all-in 3250000
+  *** FLOP *** [Jc Jd As]
+  *** TURN *** [Jc Jd As 2d]
+  *** RIVER *** [Jc Jd As 2d 7s]
+  *** WIN *** Wang Ye wins 14225000
+  *** WIN *** Leon Sturm wins 9900000
+
+Triton Hand #84: NLHE (150000/300000) ante 300000 - 9-max - dealer seat 2
+  Seat 2: Leon Sturm       (9900000 chips) [Ac 7c]
+  Seat 3: Danny Tang       (6200000 chips) [As 9d]
+  Seat 7: Wang Ye          (14225000 chips) [9c 4d]
+  Seat 8: Klemens Roiter   (9400000 chips) [Th 5d]
+  *** PREFLOP ***
+    Wang Ye: posts ante 300000
+    Danny Tang: posts SB 150000
+    Wang Ye: posts BB 300000
+    Klemens Roiter: folds
+    Leon Sturm: raises to 650000
+    Danny Tang: raises to 3300000
+    Wang Ye: folds
+    Leon Sturm: folds
+  *** WIN *** Danny Tang wins 4700000
+
+Triton Hand #85: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 2: Leon Sturm       (9250000 chips) [8h 2s]
+  Seat 3: Danny Tang       (7450000 chips) [7d 5d]
+  Seat 7: Wang Ye          (13650000 chips) [Ks Jd]
+  Seat 8: Klemens Roiter   (9400000 chips) [Ah 5s]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Wang Ye: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Leon Sturm: folds
+    Danny Tang: folds
+    Wang Ye: raises to 1000000
+    Klemens Roiter: all-in 8600000
+    Wang Ye: folds
+  *** WIN *** Klemens Roiter wins 10600000
+
+Triton Hand #86: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 7
+  Seat 2: Leon Sturm       (9250000 chips) [Qs Qc]
+  Seat 3: Danny Tang       (7450000 chips) [5c 3c]
+  Seat 7: Wang Ye          (12450000 chips) [3d 2s]
+  Seat 8: Klemens Roiter   (10600000 chips) [Ac Kd]
+  *** PREFLOP ***
+    Leon Sturm: posts ante 400000
+    Klemens Roiter: posts SB 200000
+    Leon Sturm: posts BB 400000
+    Danny Tang: folds
+    Wang Ye: folds
+    Klemens Roiter: raises to 1000000
+    Leon Sturm: raises to 3200000
+    Klemens Roiter: all-in 9400000
+    Leon Sturm: all-in 5250000
+  *** FLOP *** [Ad 4s 2d]
+  *** TURN *** [Ad 4s 2d Jd]
+  *** RIVER *** [Ad 4s 2d Jd 8h]
+  *** WIN *** Klemens Roiter wins 1750000
+  *** WIN *** Klemens Roiter wins 18100000
+
+Triton Hand #87: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 8
+  Seat 3: Danny Tang       (7450000 chips) [4c 2d]
+  Seat 7: Wang Ye          (12450000 chips) [Th 3c]
+  Seat 8: Klemens Roiter   (19850000 chips) [Ah 3d]
+  *** PREFLOP ***
+    Danny Tang: posts ante 400000
+    Danny Tang: posts BB 400000
+    Wang Ye: folds
+    Klemens Roiter: all-in 19850000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 20650000
+
+Triton Hand #88: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 8
+  Seat 3: Danny Tang       (6650000 chips) [Th 3s]
+  Seat 7: Wang Ye          (12450000 chips) [Tc 7d]
+  Seat 8: Klemens Roiter   (20650000 chips) [Kc Js]
+  *** PREFLOP ***
+    Wang Ye: posts ante 400000
+    Danny Tang: posts SB 200000
+    Wang Ye: posts BB 400000
+    Klemens Roiter: raises to 800000
+    Danny Tang: folds
+    Wang Ye: calls 400000
+  *** FLOP *** [7s 3h 2d]
+    Wang Ye: checks
+    Klemens Roiter: bets 550000
+    Wang Ye: calls 550000
+  *** TURN *** [7s 3h 2d Ks]
+    Wang Ye: checks
+    Klemens Roiter: bets 3000000
+    Wang Ye: calls 3000000
+  *** RIVER *** [7s 3h 2d Ks 3d]
+    Wang Ye: checks
+    Klemens Roiter: all-in 16300000
+    Wang Ye: all-in 7700000
+  *** WIN *** Klemens Roiter wins 8600000
+  *** WIN *** Klemens Roiter wins 24700000
+
+Triton Hand #89: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (6450000 chips) [Qs 5h]
+  Seat 7: Klemens Roiter   (33300000 chips) [Ac Td]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Danny Tang: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Danny Tang: calls 200000
+    Klemens Roiter: all-in 32500000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 33700000
+
+Triton Hand #90: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (6050000 chips) [As 7d]
+  Seat 7: Klemens Roiter   (33700000 chips) [Qd 3d]
+  *** PREFLOP ***
+    Danny Tang: posts ante 400000
+    Klemens Roiter: posts SB 200000
+    Danny Tang: posts BB 400000
+    Klemens Roiter: calls 200000
+    Danny Tang: all-in 5250000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 6450000
+
+Triton Hand #91: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (6450000 chips) [Th 4c]
+  Seat 7: Klemens Roiter   (33300000 chips) [6d 4h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Danny Tang: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Danny Tang: calls 200000
+    Klemens Roiter: checks
+  *** FLOP *** [Qs 5d 8h]
+    Klemens Roiter: checks
+    Danny Tang: bets 400000
+    Klemens Roiter: raises to 1400000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 3000000
+
+Triton Hand #92: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (5650000 chips) [7d 7s]
+  Seat 7: Klemens Roiter   (34100000 chips) [Ks 7h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 400000
+    Klemens Roiter: posts SB 200000
+    Danny Tang: posts BB 400000
+    Klemens Roiter: all-in 33900000
+    Danny Tang: all-in 4850000
+  *** FLOP *** [3s Ah 6h]
+  *** TURN *** [3s Ah 6h Tc]
+  *** RIVER *** [3s Ah 6h Tc Qs]
+  *** WIN *** Klemens Roiter wins 28850000
+  *** WIN *** Danny Tang wins 10900000
+
+Triton Hand #93: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (10900000 chips) [As 8d]
+  Seat 7: Klemens Roiter   (28850000 chips) [Th 3c]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Danny Tang: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Danny Tang: calls 200000
+    Klemens Roiter: checks
+  *** FLOP *** [6d 2c 8h]
+    Klemens Roiter: checks
+    Danny Tang: bets 500000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 1700000
+
+Triton Hand #94: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (11700000 chips) [Qd 5h]
+  Seat 7: Klemens Roiter   (28050000 chips) [Ah 4h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 400000
+    Klemens Roiter: posts SB 200000
+    Danny Tang: posts BB 400000
+    Klemens Roiter: calls 200000
+    Danny Tang: checks
+  *** FLOP *** [Qs 7s 4s]
+    Danny Tang: checks
+    Klemens Roiter: checks
+  *** TURN *** [Qs 7s 4s Th]
+    Danny Tang: bets 775000
+    Klemens Roiter: calls 775000
+  *** RIVER *** [Qs 7s 4s Th Jh]
+    Danny Tang: bets 1075000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 3825000
+
+Triton Hand #95: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (12875000 chips) [6c 2d]
+  Seat 7: Klemens Roiter   (26875000 chips) [9c 8h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Danny Tang: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Danny Tang: calls 200000
+    Klemens Roiter: checks
+  *** FLOP *** [Ah 9s Jc]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** TURN *** [Ah 9s Jc Js]
+    Klemens Roiter: checks
+    Danny Tang: bets 850000
+    Klemens Roiter: calls 850000
+  *** RIVER *** [Ah 9s Jc Js Ad]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** WIN *** Klemens Roiter wins 1450000
+  *** WIN *** Danny Tang wins 1450000
+
+Triton Hand #96: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (14525000 chips) [9h ]
+  Seat 7: Klemens Roiter   (25225000 chips) [Kc 2c]
+  *** PREFLOP ***
+    Danny Tang: posts ante 400000
+    Klemens Roiter: posts SB 200000
+    Danny Tang: posts BB 400000
+    Klemens Roiter: calls 200000
+    Danny Tang: checks
+  *** FLOP *** [6s Qh 5s]
+    Danny Tang: checks
+    Klemens Roiter: checks
+  *** TURN *** [6s Qh 5s 8c]
+    Danny Tang: checks
+    Klemens Roiter: checks
+  *** RIVER *** [6s Qh 5s 8c 4d]
+    Danny Tang: bets 775000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 1975000
+
+Triton Hand #97: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (14925000 chips) [Kc 2h]
+  Seat 7: Klemens Roiter   (24825000 chips) [7d 4h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Danny Tang: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Danny Tang: calls 200000
+    Klemens Roiter: checks
+  *** FLOP *** [8c Qh 4d]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** TURN *** [8c Qh 4d 2d]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** RIVER *** [8c Qh 4d 2d Th]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** WIN *** Klemens Roiter wins 1200000
+
+Triton Hand #98: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (14525000 chips) [6h 5d]
+  Seat 7: Klemens Roiter   (25225000 chips) [8c 5c]
+  *** PREFLOP ***
+    Danny Tang: posts ante 400000
+    Klemens Roiter: posts SB 200000
+    Danny Tang: posts BB 400000
+    Klemens Roiter: raises to 750000
+    Danny Tang: calls 550000
+  *** FLOP *** [Tc Ad Ks]
+    Danny Tang: checks
+    Klemens Roiter: bets 1600000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 3900000
+
+Triton Hand #99: NLHE (200000/400000) ante 400000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (11725000 chips) [Ac Js]
+  Seat 7: Klemens Roiter   (28025000 chips) [Ah 4d]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 400000
+    Danny Tang: posts SB 200000
+    Klemens Roiter: posts BB 400000
+    Danny Tang: raises to 650000
+    Klemens Roiter: all-in 27225000
+    Danny Tang: all-in 10875000
+  *** FLOP *** [9d 6h As]
+  *** TURN *** [9d 6h As 3c]
+  *** RIVER *** [9d 6h As 3c 6c]
+  *** WIN *** Klemens Roiter wins 15900000
+  *** WIN *** Danny Tang wins 23850000
+
+Triton Hand #100: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (23850000 chips) [5c 4c]
+  Seat 7: Klemens Roiter   (15900000 chips) [Ks 6h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 500000
+    Klemens Roiter: posts SB 250000
+    Danny Tang: posts BB 500000
+    Klemens Roiter: calls 250000
+    Danny Tang: checks
+  *** FLOP *** [7s 8d 6c]
+    Danny Tang: checks
+    Klemens Roiter: checks
+  *** TURN *** [7s 8d 6c 2h]
+    Danny Tang: bets 1175000
+    Klemens Roiter: calls 1175000
+  *** RIVER *** [7s 8d 6c 2h 5h]
+    Danny Tang: bets 650000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 4500000
+
+Triton Hand #101: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (25525000 chips) [5h 4c]
+  Seat 7: Klemens Roiter   (14225000 chips) [Ts 2h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 500000
+    Danny Tang: posts SB 250000
+    Klemens Roiter: posts BB 500000
+    Danny Tang: calls 250000
+    Klemens Roiter: raises to 1500000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 3000000
+
+Triton Hand #102: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (25025000 chips) [Ad Qs]
+  Seat 7: Klemens Roiter   (14725000 chips) [7c 3d]
+  *** PREFLOP ***
+    Danny Tang: posts ante 500000
+    Klemens Roiter: posts SB 250000
+    Danny Tang: posts BB 500000
+    Klemens Roiter: calls 250000
+    Danny Tang: raises to 1600000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 3100000
+
+Triton Hand #103: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (25525000 chips) [3h 3s]
+  Seat 7: Klemens Roiter   (14225000 chips) [As 5d]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 500000
+    Danny Tang: posts SB 250000
+    Klemens Roiter: posts BB 500000
+    Danny Tang: calls 250000
+    Klemens Roiter: checks
+  *** FLOP *** [6s 7c 6h]
+    Klemens Roiter: checks
+    Danny Tang: bets 500000
+    Klemens Roiter: calls 500000
+  *** TURN *** [6s 7c 6h Ks]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** RIVER *** [6s 7c 6h Ks Ts]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** WIN *** Danny Tang wins 2500000
+
+Triton Hand #104: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (27025000 chips) [4d ]
+  Seat 7: Klemens Roiter   (12725000 chips) [Qs 3h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 500000
+    Klemens Roiter: posts SB 250000
+    Danny Tang: posts BB 500000
+    Klemens Roiter: calls 250000
+    Danny Tang: checks
+  *** FLOP *** [8d 5d Js]
+    Danny Tang: checks
+    Klemens Roiter: bets 500000
+    Danny Tang: calls 500000
+  *** TURN *** [8d 5d Js 2s]
+    Danny Tang: checks
+    Klemens Roiter: bets 2750000
+    Danny Tang: calls 2750000
+  *** RIVER *** [8d 5d Js 2s 2h]
+    Danny Tang: checks
+    Klemens Roiter: checks
+  *** WIN *** Danny Tang wins 4000000
+  *** WIN *** Klemens Roiter wins 4000000
+
+Triton Hand #105: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (26775000 chips) [Kc 5d]
+  Seat 7: Klemens Roiter   (12975000 chips) [Qc 6h]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 500000
+    Danny Tang: posts SB 250000
+    Klemens Roiter: posts BB 500000
+    Danny Tang: calls 250000
+    Klemens Roiter: checks
+  *** FLOP *** [2h 2c 2s]
+    Klemens Roiter: checks
+    Danny Tang: checks
+  *** TURN *** [2h 2c 2s Ac]
+    Klemens Roiter: checks
+    Danny Tang: bets 500000
+    Klemens Roiter: calls 500000
+  *** RIVER *** [2h 2c 2s Ac 5h]
+    Klemens Roiter: checks
+    Danny Tang: bets 1700000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 4200000
+
+Triton Hand #106: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (28275000 chips) [9h 9c]
+  Seat 7: Klemens Roiter   (11475000 chips) [Qc 3s]
+  *** PREFLOP ***
+    Danny Tang: posts ante 500000
+    Klemens Roiter: posts SB 250000
+    Danny Tang: posts BB 500000
+    Klemens Roiter: calls 250000
+    Danny Tang: raises to 1600000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 3100000
+
+Triton Hand #107: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (28775000 chips) [Ks 3d]
+  Seat 7: Klemens Roiter   (10975000 chips) [7c 7d]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 500000
+    Danny Tang: posts SB 250000
+    Klemens Roiter: posts BB 500000
+    Danny Tang: calls 250000
+    Klemens Roiter: raises to 1250000
+    Danny Tang: folds
+  *** WIN *** Klemens Roiter wins 2750000
+
+Triton Hand #108: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 7
+  Seat 3: Danny Tang       (28275000 chips) [Kh Tc]
+  Seat 7: Klemens Roiter   (11475000 chips) [7h 6h]
+  *** PREFLOP ***
+    Danny Tang: posts ante 500000
+    Klemens Roiter: posts SB 250000
+    Danny Tang: posts BB 500000
+    Klemens Roiter: calls 250000
+    Danny Tang: all-in 27275000
+    Klemens Roiter: folds
+  *** WIN *** Danny Tang wins 28775000
+
+Triton Hand #109: NLHE (250000/500000) ante 500000 - 9-max - dealer seat 3
+  Seat 3: Danny Tang       (28775000 chips) [Ah Jh]
+  Seat 7: Klemens Roiter   (10975000 chips) [Ac 7d]
+  *** PREFLOP ***
+    Klemens Roiter: posts ante 500000
+    Danny Tang: posts SB 250000
+    Klemens Roiter: posts BB 500000
+    Danny Tang: calls 250000
+    Klemens Roiter: all-in 9975000
+    Danny Tang: calls 9975000
+  *** FLOP *** [6h 9c 6s]
+  *** TURN *** [6h 9c 6s 6d]
+  *** RIVER *** [6h 9c 6s 6d 3c]
+  *** WIN *** Danny Tang wins 21450000

@@ -1,0 +1,38 @@
+{
+  "_comment": "Stage-3 research artifact + Stage-4 tuning surface. Loaded by retrieve_solver_context() and passed to decide() as research_context. decide() has these baked in as defaults; values here under 'knobs' override sizing/thresholds without code edits. Ranges mirror examples/agent.py for documentation/reference.",
+  "source": "Parsed 10k-hand Pluribus corpus (research/notes/pluribus_stats.md) + GTO consensus (research/notes/preflop-ranges.md).",
+  "knobs": {
+    "open_size_bb": 2.2,
+    "sb_open_bb": 2.5,
+    "threebet_mult_ip": 3.3,
+    "threebet_mult_oop": 4.0,
+    "fourbet_mult": 2.2,
+    "value_bet_eq": 0.55,
+    "raise_eq": 0.72,
+    "semibluff_eq": 0.45,
+    "call_buffer": 0.02,
+    "cbet_dry": 0.45,
+    "cbet_wet": 0.70,
+    "turn_size": 0.66,
+    "river_value": 0.75,
+    "overbet": 1.25
+  },
+  "rfi": {
+    "UTG": "22+, ATs+, KTs+, QTs+, JTs, T9s, 98s, 87s, 76s, AJo+, KQo",
+    "MP":  "22+, A9s+, A5s-A2s, KTs+, QTs+, J9s+, T9s, 98s, 87s, 76s, 65s, AJo+, KQo, KJo",
+    "CO":  "22+, A2s+, K9s+, Q9s+, J9s+, T8s+, 97s+, 86s+, 76s, 65s, 54s, ATo+, KJo+, QJo",
+    "BTN": "22+, A2s+, K2s+, Q5s+, J7s+, T7s+, 96s+, 86s+, 75s+, 65s, 54s, 43s, A2o+, K9o+, Q9o+, J9o+, T9o, 98o",
+    "SB":  "22+, A2s+, K6s+, Q8s+, J8s+, T8s+, 97s+, 87s, 76s, 65s, ATo+, KTo+, QJo"
+  },
+  "threebet_value": "TT+, AQs+, AKo",
+  "threebet_bluff": "A5s-A2s, KQs, QJs, JTs",
+  "bb_flat": "22-JJ, A2s-ATs, K7s+, Q8s+, J8s+, T8s+, 97s+, 86s+, 76s, 65s, 54s, A8o+, KTo+, QTo+, JTo",
+  "fourbet_value": "KK+, AKs",
+  "fourbet_call": "QQ-TT, AQs, AKo",
+  "target_frequencies_from_pluribus": {
+    "rfi_pct": {"UTG": 18, "MP": 24, "CO": 31, "BTN": 42, "SB": 33},
+    "vs_open": {"fold": 74, "flat": 19, "3bet": 7},
+    "flop_cbet_pct": 53,
+    "vpip": 26, "pfr": 18
+  }
+}

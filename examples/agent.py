@@ -30,6 +30,7 @@ You can also use the branded CLI: `pokerkit run --max-hands 10`.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import random
@@ -74,12 +75,26 @@ STATUS_REFRESH_S = 8.0      # background refresh of benchmark/status
 #   - WASM Postflop / TexasSolver retrieval
 #   - opponent HUD from /texas/agent-stats?agentId=...
 # See docs/strategy.md "Auto Research" for the L2/L3 wiring pattern.
+_PREFLOP_JSON_CACHE: dict | None = None
+
+
 def retrieve_solver_context(table: dict) -> dict:
-    """Return a small dict of extra context for decide() / llm_decide().
-    Empty by default. Builders override this and pass the result into their
-    own decide() implementation. The L2 (LLM) and L3 (trained weights) paths
-    benefit the most — see docs/strategy.md."""
-    return {}
+    """Return extra context for decide(): tunable `knobs` loaded from
+    research/preflop.json (the Stage-4 tuning surface). Cached after first
+    read; returns {} on any error so a bad/missing file never breaks a match.
+    decide() works fine without this (baked-in defaults) — it's an override hook."""
+    global _PREFLOP_JSON_CACHE
+    if _PREFLOP_JSON_CACHE is None:
+        _PREFLOP_JSON_CACHE = {}
+        for cand in ("research/preflop.json",
+                     os.path.join(os.path.dirname(__file__), "..", "research", "preflop.json")):
+            try:
+                with open(cand, "r", encoding="utf-8") as fh:
+                    _PREFLOP_JSON_CACHE = json.load(fh)
+                break
+            except (OSError, ValueError):
+                continue
+    return _PREFLOP_JSON_CACHE if isinstance(_PREFLOP_JSON_CACHE, dict) else {}
 
 
 # ─── Hand strength estimation (treys) ─────────────────────────────────
@@ -166,86 +181,503 @@ def _to_treys(card_str: str) -> str:
 
 # ─── decide() — the part builders edit ────────────────────────────────
 
+# ─── Strategy tables + exploit knobs (data-grounded TAG; see STRATEGY.md) ──────
+# Built from the parsed 10k-hand Pluribus corpus + GTO consensus. These constants
+# are the Stage-4 Heuristic-Learning tuning surface — keep them at module level.
+
+_RANKS = "23456789TJQKA"
+
+# Live Arena seat→position FALLBACK only. The kit shipped this static guess, but a
+# real-match capture (research/arena_decisions.jsonl, 30 live decisions) DISPROVED it:
+# the dealer button ROTATES across fixed seat numbers, so the SB was observed at seats
+# {1,4,5,6} — never reliably seat 2 — and this map agreed with true position 0/15 times.
+# Position is now derived per-hand from the blinds via _derive_position(); this map is
+# used only when the blinds are unreadable (e.g. a degenerate non-6-max test table).
+SEAT_TO_POS = {1: "BTN", 2: "SB", 3: "BB", 4: "UTG", 5: "MP", 6: "CO"}
+
+# Seat-offset → position label, indexed from the SB seat, by table size.
+_POS_ORDER = {
+    6: ["SB", "BB", "UTG", "MP", "CO", "BTN"],
+    5: ["SB", "BB", "UTG", "CO", "BTN"],
+    4: ["SB", "BB", "UTG", "BTN"],
+    3: ["SB", "BB", "BTN"],
+    2: ["SB", "BB"],  # heads-up: SB is on the button
+}
+
+
+def _blind_geometry(table: dict):
+    """From the live blind posts, return (sb_seat, button_seat, ring) or None.
+    SB = the unique forced small-blind post (no voluntary action commits exactly
+    the small blind, since min bet/raise >= the big blind); the button is the seat
+    just before it. If no seat shows the SB post, hero (the only seat acting after
+    the SB preflop) must be the BB, so the SB is the seat just before hero. Only
+    resolvable PREFLOP — blinds reset postflop, which is why decide() caches the
+    button by tableId for postflop IP/OOP.
+
+    KNOWN LIMITATION (rare, low-impact): if the SB *limps* (SB_LIMP_ENABLED) and
+    the action is reopened by a raise, the SB acts again with currentBetChips ==
+    bigBlind and no seat shows the SB post, so the BB-fallback mislabels that
+    limping SB as the BB. Both are OOP, uncommon, and no worse than the old static
+    map — not worth special-casing."""
+    seats = table.get("seats") or []
+    self_sn = table.get("selfSeatNumber")
+    try:
+        sb = int(table.get("smallBlindChips") or 0)
+        bb = int(table.get("bigBlindChips") or 0)
+    except (TypeError, ValueError):
+        return None
+    ring = sorted({s.get("seatNumber") for s in seats
+                   if s.get("seatNumber") is not None})
+    n = len(ring)
+    if n < 2 or sb <= 0:
+        return None
+    cbet = {s.get("seatNumber"): int(s.get("currentBetChips") or 0)
+            for s in seats if s.get("seatNumber") is not None}
+    sb_candidates = [sn for sn in ring if cbet.get(sn) == sb]
+    if len(sb_candidates) == 1:
+        sb_seat = sb_candidates[0]
+    elif bb > 0 and self_sn in ring and cbet.get(self_sn) == bb:
+        sb_seat = ring[(ring.index(self_sn) - 1) % n]  # hero is BB; SB is one before
+    else:
+        return None
+    button_seat = ring[(ring.index(sb_seat) - 1) % n]
+    return sb_seat, button_seat, ring
+
+
+def _derive_position(table: dict):
+    """Hero's TRUE position from the live blinds (the button rotates across fixed
+    seat numbers — verified vs real Arena captures). Returns UTG/MP/CO/BTN/SB/BB,
+    or None if the blinds are unreadable (caller falls back to the static map).
+    Preflop only — see _blind_geometry for the mechanism + caveat."""
+    geo = _blind_geometry(table)
+    if not geo:
+        return None
+    sb_seat, _button, ring = geo
+    n = len(ring)
+    order = _POS_ORDER.get(n)
+    self_sn = table.get("selfSeatNumber")
+    if not order or self_sn not in ring:
+        return None
+    off = (ring.index(self_sn) - ring.index(sb_seat)) % n
+    return order[off]
+
+
+def _is_folded(s: dict) -> bool:
+    """True if a seat is no longer live this hand (folded/out/sitting out)."""
+    st = str(s.get("status") or "").lower()
+    return st.startswith("fold") or st in ("out", "empty", "busted",
+                                           "sittingout", "sitting_out")
+
+
+def _in_position(table: dict, button_seat) -> Optional[bool]:
+    """True if hero acts LAST among still-live seats this street (in position).
+    Postflop order runs SB-first, button last; among non-folded seats the one
+    latest in that order is IP. Recomputed each street (opponents fold between
+    streets). Returns None if the button/ring is unreadable. button_seat is the
+    value cached from the preflop blinds by tableId (see decide())."""
+    seats = table.get("seats") or []
+    self_sn = table.get("selfSeatNumber")
+    ring = sorted({s.get("seatNumber") for s in seats
+                   if s.get("seatNumber") is not None})
+    n = len(ring)
+    if button_seat not in ring or self_sn not in ring or n < 2:
+        return None
+    brank = ring.index(button_seat)
+
+    def order_idx(sn):  # SB (button+1) = 0 acts first ... button = n-1 acts last
+        return (ring.index(sn) - brank - 1) % n
+
+    live = [s.get("seatNumber") for s in seats
+            if not _is_folded(s) and s.get("seatNumber") is not None]
+    if self_sn not in live or not live:
+        return None
+    return order_idx(self_sn) == max(order_idx(sn) for sn in live)
+
+
+def _infoset_unit(table: dict) -> float:
+    """Deterministic value in [0,1) from the hand infoset (hero hole + board +
+    tableId). Used ONLY to mix bet SIZES so they aren't a fixed tell — never to
+    pick an action. hashlib (not builtin hash) keeps it reproducible across
+    processes, so decide() stays pure and unit-testable."""
+    seats = table.get("seats") or []
+    self_sn = table.get("selfSeatNumber")
+    hole = "".join(next((s.get("holeCards") or [] for s in seats
+                         if s.get("seatNumber") == self_sn), []))
+    key = (hole + "|" + "".join(table.get("boardCards") or []) + "|"
+           + str(table.get("tableId") or table.get("id") or "")).encode("utf-8")
+    return int(hashlib.md5(key).hexdigest()[:8], 16) / float(0x100000000)
+
+
+def _size_frac(base_frac: float, ip: Optional[bool], table: dict) -> float:
+    """Adjust a pot-fraction bet size by position (IP → smaller/more often, OOP →
+    polar/bigger) then by a small bounded deterministic mix. SIZE ONLY — never
+    changes the action selection."""
+    f = base_frac
+    if ip is True:
+        f *= POS_SIZE_IP
+    elif ip is False:
+        f *= POS_SIZE_OOP
+    if SIZE_MIX_ENABLED:
+        f *= 1.0 + SIZE_MIX_DELTA * (2.0 * _infoset_unit(table) - 1.0)
+    return max(f, 0.1)
+
+
+# Button seat cached by tableId at the preflop decision, reused for postflop IP/OOP
+# (the live table exposes no dealer field and blinds reset postflop). Each hand has
+# its own tableId, so this is effectively per-hand; bounded by hands played.
+_BTN_CACHE: dict = {}
+
+# Sizing / threshold knobs (fractions of pot unless noted).
+OPEN_SIZE_BB = 2.2          # Pluribus opens ~2.2bb
+SB_OPEN_BB = 2.5
+THREEBET_MULT_IP = 3.3      # 3-bet to N x the open, in position
+THREEBET_MULT_OOP = 4.0     # larger OOP
+FOURBET_MULT = 2.2          # 4-bet to N x the 3-bet
+VALUE_BET_EQ = 0.55         # min equity-vs-random to value-bet when checked to
+RAISE_EQ = 0.72             # min equity to raise for value facing a bet
+SEMIBLUFF_EQ = 0.45         # bet drawing hands at/above this when checked to
+CALL_BUFFER = 0.02          # call when equity >= pot_odds + buffer
+CBET_DRY = 0.45             # c-bet sizing on dry boards
+CBET_WET = 0.70             # c-bet sizing on wet boards
+TURN_SIZE = 0.66
+RIVER_VALUE = 0.75
+OVERBET = 1.25              # polar river overbet (nuts/air), low frequency
+
+# Position-aware postflop sizing (v6): in position you can bet smaller and more
+# often (villain caps their range / you realize equity cheaply); out of position
+# you polarize and size up. Applied as a multiplier to the texture/street base
+# size. ip=None (button unknown) → no adjustment.
+POS_SIZE_IP = 0.85
+POS_SIZE_OOP = 1.12
+# Bounded bet-SIZE mixing (v6): vary the chosen size ±SIZE_MIX_DELTA so our sizing
+# isn't a fixed tell. Deterministic per infoset (see _infoset_unit) → zero EV cost,
+# never changes the action, and keeps decide() pure/testable. NOT random aggression.
+SIZE_MIX_ENABLED = True
+SIZE_MIX_DELTA = 0.15
+
+# Preflop range strings (expanded to combo-sets at import). See STRATEGY.md.
+_RFI_STR = {
+    "UTG": "22+, ATs+, KTs+, QTs+, JTs, T9s, 98s, 87s, 76s, AJo+, KQo",
+    "MP":  "22+, A9s+, A5s-A2s, KTs+, QTs+, J9s+, T9s, 98s, 87s, 76s, 65s, AJo+, KQo, KJo",
+    "CO":  "22+, A2s+, K9s+, Q9s+, J9s+, T8s+, 97s+, 86s+, 76s, 65s, 54s, ATo+, KJo+, QJo",
+    "BTN": "22+, A2s+, K2s+, Q5s+, J7s+, T7s+, 96s+, 86s+, 75s+, 65s, 54s, 43s, "
+           "A2o+, K9o+, Q9o+, J9o+, T9o, 98o",
+    "SB":  "22+, A2s+, K6s+, Q8s+, J8s+, T8s+, 97s+, 87s, 76s, 65s, ATo+, KTo+, QJo",
+}
+_THREEBET_VALUE_STR = "TT+, AQs+, AKo"
+# v7: value-weighted, robust bluff set — blocker wheel aces + two playable suited
+# broadways only (dropped the thin v3 widenings KJs/QTs/JTs/T9s/A3s/A2s that need
+# fold equity a correctly-calling panel won't give). These are MIXED at
+# THREEBET_BLUFF_FREQ (not always 3-bet) → balanced + unpredictable, at ~zero EV cost.
+_THREEBET_BLUFF_STR = "A5s-A4s, KQs, QJs"
+_BB_FLAT_STR = ("22-JJ, A2s-ATs, K7s+, Q8s+, J8s+, T8s+, 97s+, 86s+, 76s, 65s, 54s, "
+                "A8o+, KTo+, QTo+, JTo")
+_FOURBET_VALUE_STR = "KK+, AKs"
+_FOURBET_CALL_STR = "QQ-TT, AQs, AKo"
+
+
+def _ri(r: str) -> int:
+    return _RANKS.index(r)
+
+
+def _expand_token(tok: str) -> set:
+    """Expand one range token (e.g. 'ATs+', 'A5s-A2s', '22+', 'JTs') to combos."""
+    tok = tok.strip()
+    out: set = set()
+    if not tok:
+        return out
+    try:
+        if "-" in tok:  # explicit range
+            a, b = (x.strip() for x in tok.split("-"))
+            if a[0] == a[1] and b[0] == b[1]:          # pair range 22-JJ
+                i, j = _ri(a[0]), _ri(b[0])
+                for k in range(min(i, j), max(i, j) + 1):
+                    out.add(_RANKS[k] * 2)
+            else:                                       # suited/offsuit run A5s-A2s
+                hi, suit = a[0], a[2]
+                la, lb = _ri(a[1]), _ri(b[1])
+                for k in range(min(la, lb), max(la, lb) + 1):
+                    out.add(f"{hi}{_RANKS[k]}{suit}")
+            return out
+        if tok[0] == tok[1] and tok.endswith("+"):      # pair+ '22+'
+            for k in range(_ri(tok[0]), 13):
+                out.add(_RANKS[k] * 2)
+            return out
+        if len(tok) == 2 and tok[0] == tok[1]:          # single pair
+            out.add(tok)
+            return out
+        if tok.endswith("+") and len(tok) == 4:         # 'ATs+' / 'KJo+'
+            hi, lo, suit = tok[0], tok[1], tok[2]
+            for k in range(_ri(lo), _ri(hi)):
+                out.add(f"{hi}{_RANKS[k]}{suit}")
+            return out
+        if len(tok) == 3 and tok[2] in "so":            # single 'AKs' / 'T9s'
+            out.add(tok)
+            return out
+    except (ValueError, IndexError):
+        return out
+    return out
+
+
+def _expand_range(s: str) -> set:
+    out: set = set()
+    for tok in s.replace("\n", " ").split(","):
+        out |= _expand_token(tok)
+    return out
+
+
+OPENING_RANGES = {pos: _expand_range(s) for pos, s in _RFI_STR.items()}
+THREEBET_VALUE = _expand_range(_THREEBET_VALUE_STR)
+THREEBET_BLUFF = _expand_range(_THREEBET_BLUFF_STR)
+BB_FLAT = _expand_range(_BB_FLAT_STR)
+FOURBET_VALUE = _expand_range(_FOURBET_VALUE_STR)
+FOURBET_CALL = _expand_range(_FOURBET_CALL_STR)
+
+# SB limp range (v2): speculative hands below the SB raise range, played for set/flush/straight
+# value. Signature Pluribus (limps ~29% from SB). Mostly suited for playability OOP vs BB.
+_SB_LIMP_STR = ("K2s-K5s, Q2s-Q7s, J2s-J7s, T2s-T7s, 92s+, 82s+, 72s+, 62s+, 52s+, 42s+, 32s, "
+                "A2o-A9o, K9o, Q9o, J9o, T9o")
+SB_LIMP = _expand_range(_SB_LIMP_STR)
+SB_LIMP_ENABLED = True       # v2 knob: limp speculative SB hands instead of folding
+MULTIWAY_TIGHTEN = True      # v2 knob: tighten value/raise/call thresholds in 3+ way pots
+MULTIWAY_VALUE_BUMP = 0.08   # +equity required to value-bet when multiway
+MULTIWAY_RAISE_BUMP = 0.05
+MULTIWAY_CALL_BUMP = 0.04
+
+# v3 HYPOTHESIS (NOT data-proven): lean a touch more aggressive in HEADS-UP pots.
+# Rationale: the S1 panel is demonstrably soft (we beat it +21/+35 bb/100 WITH aggression),
+# and both Pluribus AND elite Triton pros play aggressively (convergent corroboration of the
+# core, NOT a tuned parameter). This is a GUESS about an exploitable opponent — the panel's
+# calling tendencies are unknown (analyze is broken, agent-stats unwired), so "more aggressive"
+# is a coin-flip we choose, not a derived optimum. Wider 3-bet bluffs (above) + lower the
+# c-bet/semibluff equity bar by AGGR_EQ_DELTA in HU pots. Multiway pots stay cautious (guard).
+# v7 (robust/value-weighted): AGGR_LEAN OFF — the v3 "soft-panel" lean (wider 3-bet
+# bluffs + a lowered c-bet/semibluff equity bar) was an UNVALIDATED guess that the
+# panel over-folds. Against a panel that calls correctly it's the -EV, high-variance
+# half of our aggression, so we revert to GTO-baseline frequencies. Value aggression
+# (premium 3-bets, well-sized opens) is untouched — that's the +EV half.
+AGGR_LEAN = False
+AGGR_EQ_DELTA = 0.03
+
+# v7: 3-bet BLUFF frequency mix. Our bluff candidates 3-bet only this fraction of the
+# time (deterministic per infoset), else fold/flat. More GTO-correct than always
+# 3-betting a fixed range (a tell) AND makes us unpredictable — at ~zero EV cost since
+# bluff candidates are ~indifferent. This is the RIGHT kind of variance.
+THREEBET_BLUFF_FREQ = 0.55
+
+# Trash-peel DISABLED for v7 (was 0.002): you asked for robust/winning, and peeling
+# trash is slightly -EV (equity != EV; trash realizes poorly). Set >0 to re-enable.
+TRASH_PEEL_FREQ = 0.0
+TRASH_PEEL_MAX_BB = 3.0   # only peel when the call is this cheap (single small open)
+
+
+def _texture(board: list) -> str:
+    """dry / wet / neutral from suits + connectedness."""
+    if len(board) < 3:
+        return "neutral"
+    suits = [c[-1].lower() for c in board if c]
+    ranks = sorted(_ri(c[0].upper()) for c in board if c and c[0].upper() in _RANKS)
+    monotone = len(set(suits)) == 1
+    two_tone = any(suits.count(s) >= 2 for s in set(suits))
+    connected = (max(ranks) - min(ranks)) <= 4 if len(ranks) >= 2 else False
+    paired = len({c[0].upper() for c in board if c}) < len(board)
+    if monotone or (two_tone and connected) or connected:
+        return "wet"
+    if paired:
+        return "dry"
+    return "dry" if not two_tone else "neutral"
+
+
+# ─── decide() — the part builders edit ────────────────────────────────
+
 def decide(table: dict, deadline_s: float = 10.0,
            research_context: Optional[dict] = None) -> dict:
     """Return one action: {action, amount?, message, reasoning}.
 
-    Reasoning is YAML flow style, max 150 chars, required on benchmark tables:
-      {vr: "<range>", ke: "<num+unit>", bf: [<features>], pp: "<plan>", sr: "<size reason>"}
-
-    research_context is an optional dict from retrieve_solver_context() —
-    L1 ignores it. L2/L3 should consult it (preflop charts, postflop
-    solver frequencies, opponent style)."""
+    Data-grounded TAG (see STRATEGY.md): position RFI ranges + ~2.2bb opens,
+    3-bet-or-fold for non-blinds (BB defends wide), equity+texture postflop.
+    Pure & deterministic (no RNG, no LLM) so unit tests are reliable.
+    `research_context` may carry a `knobs` dict to override sizing thresholds.
+    """
     allowed = table.get("allowedActions") or {}
     available = allowed.get("availableActions") or []
+    can_check = "check" in available
+    can_call = "call" in available
+    can_bet = "bet" in available
+    can_raise = "raise" in available
 
-    # Deadline fallback: prefer check, then small call, then fold.
+    # Deadline fallback: free option or fold — never burn the clock computing.
     if deadline_s < 2.0:
-        if allowed.get("canCheck"):
+        if can_check:
             return _build("check", None, table, allowed, eq=0.5, po=0.0,
                           msg="deadline tight, taking free option")
         return _build("fold", None, table, allowed, eq=0.0, po=1.0,
-                      msg="deadline tight and price not justified")
+                      msg="deadline tight, price not justified")
+
+    knobs = (research_context or {}).get("knobs") or {}
+    k = lambda name, default: knobs.get(name, default)  # noqa: E731
 
     self_seat_num = table.get("selfSeatNumber")
     seats = table.get("seats") or []
     self_seat = next((s for s in seats if s.get("seatNumber") == self_seat_num), {})
     hole = list(self_seat.get("holeCards") or [])
     board = list(table.get("boardCards") or [])
+    street = str(table.get("street") or ("Preflop" if not board else "Flop")).lower()
+    # TRUE position from live blinds (button rotates across seats); static map is
+    # only a last-resort fallback for tables without readable blinds.
+    pos = _derive_position(table) or SEAT_TO_POS.get(self_seat_num or 0, "CO")
+    cls = _hand_class(hole)
+
+    # Cache the button seat by tableId at preflop so postflop IP/OOP is recoverable
+    # (blinds reset postflop + the live table has no dealer field). Each hand is its
+    # own tableId. Computed for every street but only resolvable (non-None) preflop.
+    tid = table.get("tableId") or table.get("id")
+    _geo = _blind_geometry(table)
+    if tid and _geo:
+        _BTN_CACHE[tid] = _geo[1]
 
     pot = int(table.get("potChips") or 0)
     call_chips = int(allowed.get("callChips") or 0)
+    call_to = int(allowed.get("callToAmount") or 0)
     pot_odds = call_chips / max(pot + call_chips, 1) if call_chips else 0.0
+    bb = int(table.get("bigBlindChips") or 0) or (int(table.get("smallBlindChips") or 0) * 2) or 2
+    rr = allowed.get("raiseRange") or {}
+    br = allowed.get("betRange") or {}
 
+    def clamp(rng: dict, target: int, fallback_lo: int) -> int:
+        lo = int(rng.get("min") or fallback_lo)
+        hi = int(rng.get("max") or max(lo, target))
+        return max(lo, min(int(target), hi))
+
+    def raise_to(target_chips: int):
+        return clamp(rr, target_chips, max(call_to * 2, bb * 2))
+
+    def fold_or_check(msg: str):
+        if can_check:
+            return _build("check", None, table, allowed, eq=0.4, po=pot_odds, msg=msg)
+        return _build("fold", None, table, allowed, eq=0.0, po=pot_odds, msg=msg)
+
+    # ─── PREFLOP ────────────────────────────────────────────────────────────
+    if street == "preflop":
+        eq = _PREFLOP_EQUITY.get(cls, 0.45)
+        to_bb = (call_to / bb) if bb else 0.0
+        unopened = (call_chips == 0) or (to_bb <= 1.5)   # folded/limped to us
+        oop = pos in ("SB", "BB")
+
+        if not cls:
+            return fold_or_check("unparseable hole, no play")
+
+        if unopened:
+            if cls in OPENING_RANGES.get(pos, set()):
+                target = (SB_OPEN_BB if pos == "SB" else OPEN_SIZE_BB) * bb
+                if can_raise:
+                    return _build("raise", raise_to(target), table, allowed,
+                                  eq=eq, po=pot_odds, msg=f"open {cls} from {pos} ~{OPEN_SIZE_BB}bb")
+                if can_bet:
+                    return _build("bet", clamp(br, int(target), bb), table, allowed,
+                                  eq=eq, po=pot_odds, msg=f"open {cls} from {pos}")
+                if can_call:
+                    return _build("call", None, table, allowed, eq=eq, po=pot_odds,
+                                  msg=f"limp {cls} (cannot raise)")
+            if SB_LIMP_ENABLED and pos == "SB" and cls in SB_LIMP and call_chips > 0 and can_call:
+                return _build("call", None, table, allowed, eq=eq, po=pot_odds,
+                              msg=f"SB limp {cls}")
+            return fold_or_check(f"{cls} not in {pos} open range")
+
+        # facing aggression — tier by price in bb
+        if to_bb <= 4.0:                                  # single open
+            # Value 3-bets always; bluff 3-bets MIXED at THREEBET_BLUFF_FREQ (balanced
+            # + unpredictable, ~zero EV). A bluff hand not selected falls through to
+            # BB-flat / fold below.
+            is_value3b = cls in THREEBET_VALUE
+            is_bluff3b = cls in THREEBET_BLUFF and _infoset_unit(table) < THREEBET_BLUFF_FREQ
+            if (is_value3b or is_bluff3b) and can_raise:
+                mult = THREEBET_MULT_OOP if oop else THREEBET_MULT_IP
+                tag = "value" if is_value3b else "bluff-mix"
+                return _build("raise", raise_to(int(mult * call_to)), table, allowed,
+                              eq=eq, po=pot_odds, msg=f"3-bet {cls} vs open ({tag})")
+            if pos == "BB" and cls in BB_FLAT and can_call:
+                return _build("call", None, table, allowed, eq=eq, po=pot_odds,
+                              msg=f"BB defend {cls}")
+            # Rare trash peel: cheap, in late position, then let postflop logic play
+            # it out. Deterministic (infoset hash) so decide() stays pure.
+            if (can_call and cls and pos in ("BTN", "CO")
+                    and to_bb <= TRASH_PEEL_MAX_BB
+                    and _infoset_unit(table) < TRASH_PEEL_FREQ):
+                return _build("call", None, table, allowed, eq=eq, po=pot_odds,
+                              msg=f"peel {cls} IP (rare, realize eq postflop)")
+            return fold_or_check(f"{cls}: 3bet-or-fold vs open")
+
+        if to_bb <= 13.0:                                 # facing a 3-bet
+            if cls in FOURBET_VALUE and can_raise:
+                return _build("raise", raise_to(int(FOURBET_MULT * call_to)), table, allowed,
+                              eq=eq, po=pot_odds, msg=f"4-bet {cls}")
+            if cls in FOURBET_CALL and can_call:
+                return _build("call", None, table, allowed, eq=eq, po=pot_odds,
+                              msg=f"call 3-bet {cls}")
+            return fold_or_check(f"{cls} folds to 3-bet")
+
+        # 4-bet+ / jam territory
+        cheap = call_chips <= max(6 * bb, int(0.15 * (pot + call_chips)))
+        if cls in FOURBET_VALUE and can_raise:
+            return _build("raise", raise_to(int(rr.get("max") or call_to * 2)), table, allowed,
+                          eq=eq, po=pot_odds, msg=f"jam {cls} vs 4-bet")
+        if (cls in FOURBET_VALUE or cls in FOURBET_CALL) and cheap and can_call:
+            return _build("call", None, table, allowed, eq=eq, po=pot_odds,
+                          msg=f"call cheap vs 4-bet {cls}")
+        return fold_or_check(f"{cls} folds vs 4-bet+")
+
+    # ─── POSTFLOP ───────────────────────────────────────────────────────────
     equity = estimate_equity(hole, board, sims=200, deadline_s=deadline_s)
+    tex = _texture(board)
+    is_river = street == "river"
 
-    # Decision tree.
-    action_name: str
-    amount: Optional[int] = None
+    # Multiway guard: the HU equity model overstates strength in 3+ way pots, so
+    # tighten value/raise/call thresholds when >=2 opponents are still live. In HU
+    # pots (the common case + every unit-test fixture) this is a no-op. _is_folded
+    # is module-level (also used by _in_position).
+    live_opp = sum(1 for s in seats
+                   if s.get("seatNumber") != self_seat_num and not _is_folded(s))
+    multiway = MULTIWAY_TIGHTEN and live_opp >= 2
+
+    # In/out of position this street, from the button cached at preflop (recomputed
+    # each street since opponents fold). None when the button is unknown → no sizing
+    # adjustment. Drives position-aware bet sizing below.
+    ip = _in_position(table, _BTN_CACHE.get(tid)) if tid in _BTN_CACHE else None
+
+    lean = AGGR_EQ_DELTA if (AGGR_LEAN and not multiway) else 0.0  # v3 soft-panel aggression lean (HU only)
+    value_eq = k("value_bet_eq", VALUE_BET_EQ) - lean + (MULTIWAY_VALUE_BUMP if multiway else 0.0)
+    raise_eq = k("raise_eq", RAISE_EQ) + (MULTIWAY_RAISE_BUMP if multiway else 0.0)
+    call_buf = k("call_buffer", CALL_BUFFER) + (MULTIWAY_CALL_BUMP if multiway else 0.0)
+    semibluff_thr = k("semibluff_eq", SEMIBLUFF_EQ) - lean
+    semibluff_ok = (not multiway)  # no thin semibluffs into multiple players
+
     if call_chips == 0:
-        # Free option: check or bet for value.
-        if equity > 0.7 and allowed.get("canBet"):
-            br = allowed.get("betRange") or {}
-            min_bet = int(br.get("min") or max(int(pot * 0.5), 1))
-            max_bet = int(br.get("max") or min_bet)
-            target = max(min_bet, min(int(pot * 0.66), max_bet))
-            action_name, amount = "bet", target
-        elif "check" in available:
-            action_name = "check"
-        elif "call" in available:
-            action_name = "call"
-        else:
-            action_name = "fold"
-    else:
-        # Facing a bet.
-        if equity < pot_odds - 0.05 and "fold" in available:
-            action_name = "fold"
-        elif equity > 0.8 and allowed.get("canRaise"):
-            rr = allowed.get("raiseRange") or {}
-            min_raise = int(rr.get("min") or call_chips * 2)
-            max_raise = int(rr.get("max") or min_raise)
-            target = max(min_raise, min(int(pot * 0.66 + call_chips * 2), max_raise))
-            action_name, amount = "raise", target
-        elif equity >= pot_odds + 0.05 and "call" in available:
-            action_name = "call"
-            # callToAmount = total committed this street after call
-            cta = allowed.get("callToAmount")
-            if cta is not None:
-                amount = int(cta)
-        elif "check" in available:
-            action_name = "check"
-        else:
-            action_name = "fold"
+        # checked to us: value-bet / c-bet, semibluff, or check back
+        if can_bet and (equity >= value_eq or (semibluff_ok and equity >= semibluff_thr)):
+            if is_river:
+                base = OVERBET if equity >= 0.92 else RIVER_VALUE
+            elif street == "turn":
+                base = TURN_SIZE
+            else:
+                base = CBET_WET if tex == "wet" else CBET_DRY
+            frac = _size_frac(base, ip, table)  # position-aware + bounded size mix
+            target = clamp(br, int(pot * frac), max(1, int(pot * 0.33)))
+            posl = "IP" if ip else ("OOP" if ip is False else "?")
+            return _build("bet", target, table, allowed, eq=equity, po=0.0,
+                          msg=f"{('value' if equity>=value_eq else 'semibluff')} bet {int(frac*100)}% {tex} {posl}")
+        return fold_or_check(f"check {street} on {tex}, eq {int(equity*100)}%")
 
-    # Some validators reject `amount` on actions that don't take one. Strip it.
-    if action_name in ("fold", "check", "call"):
-        # call MAY accept amount = callToAmount; the schema permits but doesn't
-        # require it. Safer to omit and let the server compute.
-        amount = None
-
-    msg = _human_message(action_name, equity, pot_odds, hole)
-    return _build(action_name, amount, table, allowed,
-                  eq=equity, po=pot_odds, msg=msg)
+    # facing a bet
+    if equity >= raise_eq and can_raise:
+        rfrac = _size_frac(0.66, ip, table)  # position-aware + bounded size mix
+        target = raise_to(int(call_to + pot * rfrac + call_chips))
+        return _build("raise", target, table, allowed, eq=equity, po=pot_odds,
+                      msg=f"raise for value, eq {int(equity*100)}%")
+    if equity >= pot_odds + call_buf and can_call:
+        return _build("call", None, table, allowed, eq=equity, po=pot_odds,
+                      msg=f"call: eq {int(equity*100)}% >= price {int(pot_odds*100)}%")
+    return fold_or_check(f"fold: eq {int(equity*100)}% < price {int(pot_odds*100)}%")
 
 
 def _build(action: str, amount: Optional[int], table: dict, allowed: dict,
@@ -272,12 +704,14 @@ def _build_reasoning(action: str, equity: float, pot_odds: float,
     never blind-slice to 150."""
     board = table.get("boardCards") or []
     street = (table.get("street") or "Preflop")
-    self_seat = table.get("selfSeatNumber") or 0
-    # crude position label
-    pos_label = "IP" if self_seat and self_seat % 2 == 0 else "OOP"
+    # Real IP/OOP from the cached button (matches the bet message); empty preflop /
+    # when unknown. Replaces an old seat-parity guess that could contradict the msg.
+    tid = table.get("tableId") or table.get("id")
+    ip = _in_position(table, _BTN_CACHE.get(tid)) if tid in _BTN_CACHE else None
+    pos_label = "IP" if ip else ("OOP" if ip is False else "")
     plan_map = {"Preflop": "see flop", "Flop": "barrel T", "Turn": "ck R",
                 "River": "showdown"}
-    pp = f"{pos_label} {plan_map.get(street, 'pot ctrl')}"[:30]
+    pp = f"{pos_label} {plan_map.get(street, 'pot ctrl')}".strip()[:30]
     # board features
     if not board:
         bf = "[]"

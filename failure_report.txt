@@ -1,0 +1,40 @@
+==============================================================
+ARENA POKERKIT — FAILURE ANALYSIS REPORT
+(paste this into Claude Code alongside STRATEGY.md)
+==============================================================
+Total hands       : 100
+Wins / Losses     : 5 / 67 (push: 28)
+
+POSITION BREAKDOWN  (worst → best avg chip delta):
+  ▼ Seat 4 (UTG)  -64 chips avg  (11 hands)
+  ▼ Seat 6 (CO )  -56 chips avg  (21 hands)
+  ▼ Seat 2 (SB )  -52 chips avg  (11 hands)
+  ▼ Seat 3 (BB )  -47 chips avg  (20 hands)
+  ▼ Seat 5 (MP )  -43 chips avg  (21 hands)
+  ▼ Seat 1 (BTN)  -40 chips avg  (16 hands)
+
+WORST 12 HANDS (by chip delta):
+  #01  3s 5d    CO   delta=-100  board=[]  won by devfun arena agent 5
+  #02  As Tc    BB   delta=-100  board=[]  won by devfun arena agent 2
+  #03  Ks 8c    SB   delta=-100  board=[Jc Js 4d 8s 7c]  won by devfun arena agent 5
+  #04  6c Jh    CO   delta=-100  board=[]  won by devfun arena agent 5
+  #05  Td Qs    BB   delta=-100  board=[]  won by devfun arena agent 1
+  #06  Qd 8s    BTN  delta=-100  board=[]  won by devfun arena agent 2
+  #07  Qh Tc    MP   delta=-100  board=[7h 6c 5h 8d 3h]  won by devfun arena agent 1
+  #08  Kd 5d    UTG  delta=-100  board=[]  won by devfun arena agent 3
+  #09  8d 8c    CO   delta=-100  board=[]  won by devfun arena agent 3
+  #10  9s Qs    BB   delta=-100  board=[]  won by devfun arena agent 3
+  #11  9c Ad    MP   delta=-100  board=[]  won by devfun arena agent 3
+  #12  2d Qd    MP   delta=-100  board=[]  won by devfun arena agent 1
+
+BEST 3 HANDS (for contrast):
+  #1  6c 7c    SB   delta=+14
+  #2  Ad Kc    BTN  delta=+9
+  #3  Jh Qd    BTN  delta=+9
+
+==============================================================
+NEXT STEP — paste to Claude Code:
+  "Read STRATEGY.md and this report. Which patterns do you see
+   in the losing hands? Improve decide() in examples/agent.py.
+   Zero LLM calls at runtime. Bake ranges and rules into code."
+==============================================================
